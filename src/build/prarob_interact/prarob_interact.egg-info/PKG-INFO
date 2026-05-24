@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: prarob-interact
+Version: 0.0.0
+Summary: ROSA-enabled package for the robotics practicum course at UNIZG-FER.
+Maintainer: root
+Maintainer-email: pero.drobac@fer.hr
+License: TODO: License declaration
+Provides-Extra: test

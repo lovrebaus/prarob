@@ -1,0 +1,7 @@
+dotenv
+jpl-rosa
+langchain_openai
+setuptools
+
+[test]
+pytest

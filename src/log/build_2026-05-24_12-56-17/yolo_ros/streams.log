@@ -1,0 +1,49 @@
+[1.029s] Invoking command in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_ros': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/src/build/yolo_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_ros build --build-base /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build install --record /home/karlo-jularic/ros2_ws/src/build/yolo_ros/install.log --single-version-externally-managed install_data
+[1.333s] running egg_info
+[1.333s] creating ../../build/yolo_ros/yolo_ros.egg-info
+[1.355s] writing ../../build/yolo_ros/yolo_ros.egg-info/PKG-INFO
+[1.355s] writing dependency_links to ../../build/yolo_ros/yolo_ros.egg-info/dependency_links.txt
+[1.355s] writing entry points to ../../build/yolo_ros/yolo_ros.egg-info/entry_points.txt
+[1.355s] writing requirements to ../../build/yolo_ros/yolo_ros.egg-info/requires.txt
+[1.355s] writing top-level names to ../../build/yolo_ros/yolo_ros.egg-info/top_level.txt
+[1.355s] writing manifest file '../../build/yolo_ros/yolo_ros.egg-info/SOURCES.txt'
+[1.402s] reading manifest file '../../build/yolo_ros/yolo_ros.egg-info/SOURCES.txt'
+[1.402s] writing manifest file '../../build/yolo_ros/yolo_ros.egg-info/SOURCES.txt'
+[1.403s] running build
+[1.403s] running build_py
+[1.403s] creating /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build
+[1.403s] creating /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib
+[1.403s] creating /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros
+[1.403s] copying yolo_ros/__init__.py -> /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros
+[1.404s] copying yolo_ros/yolo_node.py -> /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros
+[1.404s] copying yolo_ros/detect_3d_node.py -> /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros
+[1.404s] copying yolo_ros/tracking_node.py -> /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros
+[1.404s] copying yolo_ros/debug_node.py -> /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros
+[1.404s] running install
+[1.410s] running install_lib
+[1.432s] creating /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros
+[1.432s] copying /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros/__init__.py -> /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros
+[1.433s] copying /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros/yolo_node.py -> /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros
+[1.433s] copying /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros/detect_3d_node.py -> /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros
+[1.433s] copying /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros/tracking_node.py -> /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros
+[1.433s] copying /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros/debug_node.py -> /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros
+[1.434s] byte-compiling /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros/__init__.py to __init__.cpython-312.pyc
+[1.434s] byte-compiling /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros/yolo_node.py to yolo_node.cpython-312.pyc
+[1.436s] byte-compiling /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros/detect_3d_node.py to detect_3d_node.cpython-312.pyc
+[1.442s] byte-compiling /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros/tracking_node.py to tracking_node.cpython-312.pyc
+[1.443s] byte-compiling /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros/debug_node.py to debug_node.cpython-312.pyc
+[1.445s] running install_data
+[1.445s] creating /home/karlo-jularic/ros2_ws/src/install/yolo_ros/share/ament_index
+[1.445s] creating /home/karlo-jularic/ros2_ws/src/install/yolo_ros/share/ament_index/resource_index
+[1.445s] creating /home/karlo-jularic/ros2_ws/src/install/yolo_ros/share/ament_index/resource_index/packages
+[1.446s] copying resource/yolo_ros -> /home/karlo-jularic/ros2_ws/src/install/yolo_ros/share/ament_index/resource_index/packages
+[1.446s] copying package.xml -> /home/karlo-jularic/ros2_ws/src/install/yolo_ros/share/yolo_ros
+[1.446s] running install_egg_info
+[1.469s] Copying ../../build/yolo_ros/yolo_ros.egg-info to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros-4.6.0-py3.12.egg-info
+[1.470s] running install_scripts
+[1.610s] Installing debug_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[1.610s] Installing detect_3d_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[1.610s] Installing tracking_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[1.611s] Installing yolo_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[1.611s] writing list of installed files to '/home/karlo-jularic/ros2_ws/src/build/yolo_ros/install.log'
+[1.649s] Invoked command in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_ros' returned '0': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/src/build/yolo_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_ros build --build-base /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build install --record /home/karlo-jularic/ros2_ws/src/build/yolo_ros/install.log --single-version-externally-managed install_data

@@ -1,0 +1,22 @@
+running develop
+running egg_info
+writing prarob_calib.egg-info/PKG-INFO
+writing dependency_links to prarob_calib.egg-info/dependency_links.txt
+writing entry points to prarob_calib.egg-info/entry_points.txt
+writing requirements to prarob_calib.egg-info/requires.txt
+writing top-level names to prarob_calib.egg-info/top_level.txt
+reading manifest file 'prarob_calib.egg-info/SOURCES.txt'
+writing manifest file 'prarob_calib.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages/prarob-calib.egg-link (link to .)
+Installing cam_to_world script to /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/prarob_calib
+
+Installed /home/karlo-jularic/ros2_ws/build/prarob_calib
+running symlink_data
+symbolically linking /home/karlo-jularic/ros2_ws/build/prarob_calib/resource/prarob_calib -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/ament_index/resource_index/packages
+symbolically linking /home/karlo-jularic/ros2_ws/build/prarob_calib/package.xml -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib
+symbolically linking /home/karlo-jularic/ros2_ws/build/prarob_calib/launch/camera_calib.launch.py -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/launch
+symbolically linking /home/karlo-jularic/ros2_ws/build/prarob_calib/launch/camera_world.launch.py -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/launch
+symbolically linking /home/karlo-jularic/ros2_ws/build/prarob_calib/config/camera_calibration_params.yaml -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/config
+symbolically linking /home/karlo-jularic/ros2_ws/build/prarob_calib/config/camera_params.yaml -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/config
+symbolically linking /home/karlo-jularic/ros2_ws/build/prarob_calib/config/logitech_calib.yaml -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/config

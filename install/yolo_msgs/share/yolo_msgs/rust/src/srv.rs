@@ -1,0 +1,1 @@
+/home/karlo-jularic/ros2_ws/build/yolo_msgs/rosidl_generator_rs/yolo_msgs/rust/src/srv.rs

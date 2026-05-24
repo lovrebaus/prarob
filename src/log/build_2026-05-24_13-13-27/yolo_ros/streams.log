@@ -1,0 +1,26 @@
+[1.119s] Invoking command in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_ros': CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs:/home/karlo-jularic/ros2_ws/src/install/yolo_bringup:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/src/build/yolo_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/prarob_calib/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_ros build --build-base /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build install --record /home/karlo-jularic/ros2_ws/src/build/yolo_ros/install.log --single-version-externally-managed install_data
+[1.396s] running egg_info
+[1.416s] writing ../../build/yolo_ros/yolo_ros.egg-info/PKG-INFO
+[1.416s] writing dependency_links to ../../build/yolo_ros/yolo_ros.egg-info/dependency_links.txt
+[1.416s] writing entry points to ../../build/yolo_ros/yolo_ros.egg-info/entry_points.txt
+[1.417s] writing requirements to ../../build/yolo_ros/yolo_ros.egg-info/requires.txt
+[1.417s] writing top-level names to ../../build/yolo_ros/yolo_ros.egg-info/top_level.txt
+[1.460s] reading manifest file '../../build/yolo_ros/yolo_ros.egg-info/SOURCES.txt'
+[1.460s] writing manifest file '../../build/yolo_ros/yolo_ros.egg-info/SOURCES.txt'
+[1.460s] running build
+[1.460s] running build_py
+[1.461s] copying yolo_ros/yolo_node.py -> /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros
+[1.461s] copying yolo_ros/tracking_node.py -> /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build/lib/yolo_ros
+[1.461s] running install
+[1.466s] running install_lib
+[1.488s] running install_data
+[1.488s] running install_egg_info
+[1.512s] removing '/home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros-4.6.0-py3.12.egg-info' (and everything under it)
+[1.513s] Copying ../../build/yolo_ros/yolo_ros.egg-info to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros-4.6.0-py3.12.egg-info
+[1.514s] running install_scripts
+[1.660s] Installing debug_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[1.660s] Installing detect_3d_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[1.660s] Installing tracking_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[1.660s] Installing yolo_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[1.661s] writing list of installed files to '/home/karlo-jularic/ros2_ws/src/build/yolo_ros/install.log'
+[1.688s] Invoked command in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_ros' returned '0': CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs:/home/karlo-jularic/ros2_ws/src/install/yolo_bringup:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/src/build/yolo_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/prarob_calib/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_ros build --build-base /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build install --record /home/karlo-jularic/ros2_ws/src/build/yolo_ros/install.log --single-version-externally-managed install_data

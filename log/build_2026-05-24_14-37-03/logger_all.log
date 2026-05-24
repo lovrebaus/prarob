@@ -1,0 +1,546 @@
+[0.095s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.095s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x74ea87ecc710>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x74ea87e46570>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x74ea87e46570>>, mixin_verb=('build',))
+[0.127s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.127s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.127s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.127s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.127s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.127s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.128s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/karlo-jularic/ros2_ws'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_calib) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_calib) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_calib) by extension 'ignore_ament_install'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_calib) by extensions ['colcon_pkg']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_calib) by extension 'colcon_pkg'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_calib) by extensions ['colcon_meta']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_calib) by extension 'colcon_meta'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_calib) by extensions ['ros']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_calib) by extension 'ros'
+[0.152s] DEBUG:colcon.colcon_core.package_identification:Package 'src/prarob_calib' with type 'ros.ament_python' and name 'prarob_calib'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_interact) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_interact) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_interact) by extension 'ignore_ament_install'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_interact) by extensions ['colcon_pkg']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_interact) by extension 'colcon_pkg'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_interact) by extensions ['colcon_meta']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_interact) by extension 'colcon_meta'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_interact) by extensions ['ros']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_interact) by extension 'ros'
+[0.153s] DEBUG:colcon.colcon_core.package_identification:Package 'src/prarob_interact' with type 'ros.ament_python' and name 'prarob_interact'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extensions ['ignore', 'ignore_ament_install']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extension 'ignore'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extension 'ignore_ament_install'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extensions ['colcon_pkg']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extension 'colcon_pkg'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extensions ['colcon_meta']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extension 'colcon_meta'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extensions ['ros']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extension 'ros'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extensions ['cmake', 'python']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extension 'cmake'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extension 'python'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extensions ['python_setup_py']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo) by extension 'python_setup_py'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extensions ['ignore', 'ignore_ament_install']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extension 'ignore'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extension 'ignore_ament_install'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extensions ['colcon_pkg']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extension 'colcon_pkg'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extensions ['colcon_meta']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extension 'colcon_meta'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extensions ['ros']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extension 'ros'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extensions ['cmake', 'python']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extension 'cmake'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extension 'python'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extensions ['python_setup_py']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/docs) by extension 'python_setup_py'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_bringup) by extension 'ignore'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_bringup) by extension 'ignore_ament_install'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_bringup) by extensions ['colcon_pkg']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_bringup) by extension 'colcon_pkg'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_bringup) by extensions ['colcon_meta']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_bringup) by extension 'colcon_meta'
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_bringup) by extensions ['ros']
+[0.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_bringup) by extension 'ros'
+[0.155s] DEBUG:colcon.colcon_core.package_identification:Package 'src/prarob_yolo/yolo_bringup' with type 'ros.ament_cmake' and name 'yolo_bringup'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_msgs) by extension 'ignore'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_msgs) by extension 'ignore_ament_install'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_msgs) by extensions ['colcon_pkg']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_msgs) by extension 'colcon_pkg'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_msgs) by extensions ['colcon_meta']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_msgs) by extension 'colcon_meta'
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_msgs) by extensions ['ros']
+[0.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_msgs) by extension 'ros'
+[0.155s] DEBUG:colcon.colcon_core.package_identification:Package 'src/prarob_yolo/yolo_msgs' with type 'ros.ament_cmake' and name 'yolo_msgs'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_processing) by extensions ['ignore', 'ignore_ament_install']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_processing) by extension 'ignore'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_processing) by extension 'ignore_ament_install'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_processing) by extensions ['colcon_pkg']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_processing) by extension 'colcon_pkg'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_processing) by extensions ['colcon_meta']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_processing) by extension 'colcon_meta'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_processing) by extensions ['ros']
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_processing) by extension 'ros'
+[0.156s] DEBUG:colcon.colcon_core.package_identification:Package 'src/prarob_yolo/yolo_processing' with type 'ros.ament_python' and name 'yolo_processing'
+[0.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_ros) by extension 'ignore'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_ros) by extension 'ignore_ament_install'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_ros) by extensions ['colcon_pkg']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_ros) by extension 'colcon_pkg'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_ros) by extensions ['colcon_meta']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_ros) by extension 'colcon_meta'
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_ros) by extensions ['ros']
+[0.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/prarob_yolo/yolo_ros) by extension 'ros'
+[0.157s] DEBUG:colcon.colcon_core.package_identification:Package 'src/prarob_yolo/yolo_ros' with type 'ros.ament_python' and name 'yolo_ros'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_prarob) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_prarob) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_prarob) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_prarob) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_prarob) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_prarob) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_prarob) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_prarob) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_prarob) by extension 'ros'
+[0.159s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_prarob' with type 'ros.ament_cmake' and name 'ros2_prarob'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/venv) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/venv) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/venv) ignored
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.174s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.174s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.176s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 367 installed packages in /opt/ros/jazzy
+[0.177s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'prarob_calib' build argument 'cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'prarob_calib' build argument 'cmake_target' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_calib' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_calib' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_calib' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_calib' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_calib' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_calib' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_calib' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] DEBUG:colcon.colcon_core.verb:Building package 'prarob_calib' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/karlo-jularic/ros2_ws/build/prarob_calib', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/karlo-jularic/ros2_ws/install/prarob_calib', 'merge_install': False, 'path': '/home/karlo-jularic/ros2_ws/src/prarob_calib', 'symlink_install': True, 'test_result_base': None}
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_interact' build argument 'cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_interact' build argument 'cmake_target' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_interact' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_interact' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_interact' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_interact' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_interact' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_interact' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'prarob_interact' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] DEBUG:colcon.colcon_core.verb:Building package 'prarob_interact' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/karlo-jularic/ros2_ws/build/prarob_interact', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/karlo-jularic/ros2_ws/install/prarob_interact', 'merge_install': False, 'path': '/home/karlo-jularic/ros2_ws/src/prarob_interact', 'symlink_install': True, 'test_result_base': None}
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'ros2_prarob' build argument 'cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'ros2_prarob' build argument 'cmake_target' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'ros2_prarob' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'ros2_prarob' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'ros2_prarob' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'ros2_prarob' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'ros2_prarob' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'ros2_prarob' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'ros2_prarob' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.219s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_prarob' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/karlo-jularic/ros2_ws/build/ros2_prarob', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/karlo-jularic/ros2_ws/install/ros2_prarob', 'merge_install': False, 'path': '/home/karlo-jularic/ros2_ws/src/ros2_prarob', 'symlink_install': True, 'test_result_base': None}
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_msgs' build argument 'cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_msgs' build argument 'cmake_target' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.219s] DEBUG:colcon.colcon_core.verb:Building package 'yolo_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/karlo-jularic/ros2_ws/build/yolo_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/karlo-jularic/ros2_ws/install/yolo_msgs', 'merge_install': False, 'path': '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_processing' build argument 'cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_processing' build argument 'cmake_target' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_processing' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_processing' build argument 'cmake_clean_cache' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_processing' build argument 'cmake_clean_first' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_processing' build argument 'cmake_force_configure' from command line to 'False'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_processing' build argument 'ament_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_processing' build argument 'catkin_cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_processing' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.219s] DEBUG:colcon.colcon_core.verb:Building package 'yolo_processing' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/karlo-jularic/ros2_ws/build/yolo_processing', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/karlo-jularic/ros2_ws/install/yolo_processing', 'merge_install': False, 'path': '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_processing', 'symlink_install': True, 'test_result_base': None}
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_ros' build argument 'cmake_args' from command line to 'None'
+[0.219s] Level 5:colcon.colcon_core.verb:set package 'yolo_ros' build argument 'cmake_target' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_ros' build argument 'cmake_clean_first' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_ros' build argument 'cmake_force_configure' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_ros' build argument 'ament_cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.220s] DEBUG:colcon.colcon_core.verb:Building package 'yolo_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/karlo-jularic/ros2_ws/build/yolo_ros', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/karlo-jularic/ros2_ws/install/yolo_ros', 'merge_install': False, 'path': '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_ros', 'symlink_install': True, 'test_result_base': None}
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_bringup' build argument 'cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_bringup' build argument 'cmake_target' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.220s] Level 5:colcon.colcon_core.verb:set package 'yolo_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.220s] DEBUG:colcon.colcon_core.verb:Building package 'yolo_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/karlo-jularic/ros2_ws/build/yolo_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/karlo-jularic/ros2_ws/install/yolo_bringup', 'merge_install': False, 'path': '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.220s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.221s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.221s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_msgs' with build type 'ament_cmake'
+[0.221s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_msgs'
+[0.223s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.223s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.223s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.227s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/karlo-jularic/ros2_ws/src/prarob_calib' with build type 'ament_python'
+[0.227s] Level 1:colcon.colcon_core.shell:create_environment_hook('prarob_calib', 'ament_prefix_path')
+[0.227s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/hook/ament_prefix_path.ps1'
+[0.228s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/hook/ament_prefix_path.dsv'
+[0.228s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/hook/ament_prefix_path.sh'
+[0.228s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.228s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.231s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/karlo-jularic/ros2_ws/src/prarob_interact' with build type 'ament_python'
+[0.231s] Level 1:colcon.colcon_core.shell:create_environment_hook('prarob_interact', 'ament_prefix_path')
+[0.232s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact/hook/ament_prefix_path.ps1'
+[0.232s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact/hook/ament_prefix_path.dsv'
+[0.233s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact/hook/ament_prefix_path.sh'
+[0.233s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.233s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.236s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/karlo-jularic/ros2_ws/src/ros2_prarob' with build type 'ament_cmake'
+[0.236s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/karlo-jularic/ros2_ws/src/ros2_prarob'
+[0.236s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.236s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.241s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/yolo_msgs -- -j16 -l16
+[0.467s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/karlo-jularic/ros2_ws/src/prarob_calib'
+[0.467s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.467s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.671s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/karlo-jularic/ros2_ws/src/prarob_interact'
+[0.671s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.671s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.682s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/yolo_msgs -- -j16 -l16
+[0.691s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/build/yolo_msgs
+[0.694s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/ros2_prarob -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/ros2_prarob
+[0.787s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolo_msgs)
+[0.788s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/build/yolo_msgs
+[0.790s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs' for CMake module files
+[0.790s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs' for CMake config files
+[0.793s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_msgs', 'cmake_prefix_path')
+[0.793s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/cmake_prefix_path.ps1'
+[0.793s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/cmake_prefix_path.dsv'
+[0.794s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/cmake_prefix_path.sh'
+[0.795s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib'
+[0.795s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_msgs', 'ld_library_path_lib')
+[0.795s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/ld_library_path_lib.ps1'
+[0.795s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/ld_library_path_lib.dsv'
+[0.795s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/ld_library_path_lib.sh'
+[0.796s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs/bin'
+[0.796s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/pkgconfig/yolo_msgs.pc'
+[0.796s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages'
+[0.796s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_msgs', 'pythonpath')
+[0.796s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/pythonpath.ps1'
+[0.797s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/pythonpath.dsv'
+[0.797s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/pythonpath.sh'
+[0.797s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs/bin'
+[0.798s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/package.ps1'
+[0.799s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/package.dsv'
+[0.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/package.sh'
+[0.800s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/package.bash'
+[0.800s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/package.zsh'
+[0.801s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/colcon-core/packages/yolo_msgs)
+[0.801s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolo_msgs)
+[0.801s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs' for CMake module files
+[0.802s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs' for CMake config files
+[0.804s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_msgs', 'cmake_prefix_path')
+[0.804s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/cmake_prefix_path.ps1'
+[0.805s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/cmake_prefix_path.dsv'
+[0.805s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/cmake_prefix_path.sh'
+[0.805s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib'
+[0.805s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_msgs', 'ld_library_path_lib')
+[0.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/ld_library_path_lib.ps1'
+[0.806s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/ld_library_path_lib.dsv'
+[0.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/ld_library_path_lib.sh'
+[0.807s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs/bin'
+[0.807s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/pkgconfig/yolo_msgs.pc'
+[0.807s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages'
+[0.807s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_msgs', 'pythonpath')
+[0.807s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/pythonpath.ps1'
+[0.808s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/pythonpath.dsv'
+[0.808s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/hook/pythonpath.sh'
+[0.809s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_msgs/bin'
+[0.809s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/package.ps1'
+[0.809s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/package.dsv'
+[0.810s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/package.sh'
+[0.810s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/package.bash'
+[0.811s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/yolo_msgs/package.zsh'
+[0.811s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/karlo-jularic/ros2_ws/install/yolo_msgs/share/colcon-core/packages/yolo_msgs)
+[0.811s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_ros' with build type 'ament_python'
+[0.811s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_ros', 'ament_prefix_path')
+[0.811s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_ros/share/yolo_ros/hook/ament_prefix_path.ps1'
+[0.812s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_ros/share/yolo_ros/hook/ament_prefix_path.dsv'
+[0.813s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_ros/share/yolo_ros/hook/ament_prefix_path.sh'
+[0.813s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.813s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.817s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_processing' with build type 'ament_python'
+[0.817s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_processing', 'ament_prefix_path')
+[0.817s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/hook/ament_prefix_path.ps1'
+[0.817s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/hook/ament_prefix_path.dsv'
+[0.818s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/hook/ament_prefix_path.sh'
+[0.818s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.818s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.053s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_ros'
+[1.053s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.053s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.284s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_processing'
+[1.285s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.285s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.387s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/prarob_interact': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/build/prarob_interact/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/prarob_interact/build --no-deps symlink_data
+[1.389s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/prarob_calib': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/build/prarob_calib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/prarob_calib/build --no-deps symlink_data
+[1.773s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/ros2_prarob -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/ros2_prarob
+[1.774s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/ros2_prarob -- -j16 -l16
+[1.820s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/ros2_prarob -- -j16 -l16
+[1.820s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/build/ros2_prarob
+[2.016s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/karlo-jularic/ros2_ws/install/yolo_processing/share/ament_index/resource_index/packages/yolo_processing
+[2.016s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/package.xml
+[2.016s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/launch/draw_detections.launch.py
+[2.016s] DEBUG:colcon.colcon_core.task.python.build:While undoing a previous installation files outside the Python library path are being ignored: /home/karlo-jularic/ros2_ws/install/yolo_processing/lib/yolo_processing/yolo_processor_node
+[2.019s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_processing': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_processing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/yolo_processing/build --no-deps symlink_data --force
+[2.029s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_ros': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/yolo_ros/build --no-deps symlink_data
+[2.091s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_prarob)
+[2.091s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/build/ros2_prarob
+[2.091s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob' for CMake module files
+[2.092s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob' for CMake config files
+[2.092s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_prarob', 'cmake_prefix_path')
+[2.092s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/hook/cmake_prefix_path.ps1'
+[2.093s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/hook/cmake_prefix_path.dsv'
+[2.093s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/hook/cmake_prefix_path.sh'
+[2.094s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob/lib'
+[2.094s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob/bin'
+[2.094s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob/lib/pkgconfig/ros2_prarob.pc'
+[2.094s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob/lib/python3.12/site-packages'
+[2.094s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob/bin'
+[2.095s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.ps1'
+[2.095s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.dsv'
+[2.095s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.sh'
+[2.096s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.bash'
+[2.096s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.zsh'
+[2.096s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/colcon-core/packages/ros2_prarob)
+[2.097s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_prarob)
+[2.097s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob' for CMake module files
+[2.098s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob' for CMake config files
+[2.098s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_prarob', 'cmake_prefix_path')
+[2.098s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/hook/cmake_prefix_path.ps1'
+[2.099s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/hook/cmake_prefix_path.dsv'
+[2.099s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/hook/cmake_prefix_path.sh'
+[2.100s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob/lib'
+[2.100s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob/bin'
+[2.100s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob/lib/pkgconfig/ros2_prarob.pc'
+[2.100s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob/lib/python3.12/site-packages'
+[2.100s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/ros2_prarob/bin'
+[2.100s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.ps1'
+[2.101s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.dsv'
+[2.101s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.sh'
+[2.102s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.bash'
+[2.102s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.zsh'
+[2.102s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/karlo-jularic/ros2_ws/install/ros2_prarob/share/colcon-core/packages/ros2_prarob)
+[2.191s] Level 1:colcon.colcon_core.shell:create_environment_hook('prarob_calib', 'pythonpath_develop')
+[2.192s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/build/prarob_calib/share/prarob_calib/hook/pythonpath_develop.ps1'
+[2.192s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/prarob_calib' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/build/prarob_calib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/prarob_calib/build --no-deps symlink_data
+[2.192s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/build/prarob_calib/share/prarob_calib/hook/pythonpath_develop.dsv'
+[2.193s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/build/prarob_calib/share/prarob_calib/hook/pythonpath_develop.sh'
+[2.193s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_calib' for CMake module files
+[2.194s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_calib' for CMake config files
+[2.194s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_calib/lib'
+[2.194s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_calib/bin'
+[2.194s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_calib/lib/pkgconfig/prarob_calib.pc'
+[2.195s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages'
+[2.195s] Level 1:colcon.colcon_core.shell:create_environment_hook('prarob_calib', 'pythonpath')
+[2.195s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/hook/pythonpath.ps1'
+[2.195s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/hook/pythonpath.dsv'
+[2.196s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/hook/pythonpath.sh'
+[2.196s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_calib/bin'
+[2.196s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(prarob_calib)
+[2.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/package.ps1'
+[2.197s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/package.dsv'
+[2.197s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/package.sh'
+[2.198s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/package.bash'
+[2.198s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/package.zsh'
+[2.198s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/karlo-jularic/ros2_ws/install/prarob_calib/share/colcon-core/packages/prarob_calib)
+[2.199s] Level 1:colcon.colcon_core.shell:create_environment_hook('prarob_interact', 'pythonpath_develop')
+[2.200s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/build/prarob_interact/share/prarob_interact/hook/pythonpath_develop.ps1'
+[2.200s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/prarob_interact' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/build/prarob_interact/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/prarob_interact/build --no-deps symlink_data
+[2.200s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/build/prarob_interact/share/prarob_interact/hook/pythonpath_develop.dsv'
+[2.201s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/build/prarob_interact/share/prarob_interact/hook/pythonpath_develop.sh'
+[2.201s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_interact' for CMake module files
+[2.202s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_interact' for CMake config files
+[2.202s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_interact/lib'
+[2.202s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_interact/bin'
+[2.202s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_interact/lib/pkgconfig/prarob_interact.pc'
+[2.202s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages'
+[2.202s] Level 1:colcon.colcon_core.shell:create_environment_hook('prarob_interact', 'pythonpath')
+[2.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact/hook/pythonpath.ps1'
+[2.203s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact/hook/pythonpath.dsv'
+[2.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact/hook/pythonpath.sh'
+[2.204s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/prarob_interact/bin'
+[2.204s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(prarob_interact)
+[2.204s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact/package.ps1'
+[2.205s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact/package.dsv'
+[2.205s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact/package.sh'
+[2.206s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact/package.bash'
+[2.206s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact/package.zsh'
+[2.206s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/karlo-jularic/ros2_ws/install/prarob_interact/share/colcon-core/packages/prarob_interact)
+[2.741s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_ros', 'pythonpath_develop')
+[2.741s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_ros' returned '0': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/yolo_ros/build --no-deps symlink_data
+[2.742s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/build/yolo_ros/share/yolo_ros/hook/pythonpath_develop.ps1'
+[2.742s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/build/yolo_ros/share/yolo_ros/hook/pythonpath_develop.dsv'
+[2.742s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/build/yolo_ros/share/yolo_ros/hook/pythonpath_develop.sh'
+[2.743s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_ros' for CMake module files
+[2.743s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_ros' for CMake config files
+[2.744s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_ros/lib'
+[2.744s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_ros/bin'
+[2.744s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/pkgconfig/yolo_ros.pc'
+[2.744s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages'
+[2.744s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_ros', 'pythonpath')
+[2.744s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_ros/share/yolo_ros/hook/pythonpath.ps1'
+[2.744s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_ros/share/yolo_ros/hook/pythonpath.dsv'
+[2.745s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_ros/share/yolo_ros/hook/pythonpath.sh'
+[2.745s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_ros/bin'
+[2.745s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolo_ros)
+[2.745s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_ros/share/yolo_ros/package.ps1'
+[2.746s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/karlo-jularic/ros2_ws/install/yolo_ros/share/yolo_ros/package.dsv'
+[2.746s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_ros/share/yolo_ros/package.sh'
+[2.747s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_ros/share/yolo_ros/package.bash'
+[2.747s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_ros/share/yolo_ros/package.zsh'
+[2.747s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/karlo-jularic/ros2_ws/install/yolo_ros/share/colcon-core/packages/yolo_ros)
+[2.748s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_bringup' with build type 'ament_cmake'
+[2.748s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_bringup'
+[2.748s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.748s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.752s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_processing', 'pythonpath_develop')
+[2.752s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/build/yolo_processing/share/yolo_processing/hook/pythonpath_develop.ps1'
+[2.752s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_processing' returned '0': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_processing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/yolo_processing/build --no-deps symlink_data --force
+[2.753s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/build/yolo_processing/share/yolo_processing/hook/pythonpath_develop.dsv'
+[2.753s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/build/yolo_processing/share/yolo_processing/hook/pythonpath_develop.sh'
+[2.753s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_processing' for CMake module files
+[2.754s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_processing' for CMake config files
+[2.754s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_processing/lib'
+[2.754s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_processing/bin'
+[2.754s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/pkgconfig/yolo_processing.pc'
+[2.754s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages'
+[2.754s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_processing', 'pythonpath')
+[2.755s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/hook/pythonpath.ps1'
+[2.755s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/hook/pythonpath.dsv'
+[2.755s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/hook/pythonpath.sh'
+[2.756s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_processing/bin'
+[2.756s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolo_processing)
+[2.756s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/package.ps1'
+[2.756s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/package.dsv'
+[2.757s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/package.sh'
+[2.757s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/package.bash'
+[2.757s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/package.zsh'
+[2.758s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/karlo-jularic/ros2_ws/install/yolo_processing/share/colcon-core/packages/yolo_processing)
+[2.760s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/yolo_bringup
+[3.043s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup' returned '0': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/yolo_bringup
+[3.044s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/yolo_bringup -- -j16 -l16
+[3.076s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup' returned '0': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/yolo_bringup -- -j16 -l16
+[3.077s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/build/yolo_bringup
+[3.279s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolo_bringup)
+[3.280s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup' for CMake module files
+[3.280s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup' returned '0': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/build/yolo_bringup
+[3.281s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup' for CMake config files
+[3.281s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_bringup', 'cmake_prefix_path')
+[3.281s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/hook/cmake_prefix_path.ps1'
+[3.281s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/hook/cmake_prefix_path.dsv'
+[3.282s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/hook/cmake_prefix_path.sh'
+[3.282s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup/bin'
+[3.282s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup/lib/pkgconfig/yolo_bringup.pc'
+[3.282s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup/lib/python3.12/site-packages'
+[3.282s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup/bin'
+[3.283s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.ps1'
+[3.283s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.dsv'
+[3.283s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.sh'
+[3.284s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.bash'
+[3.284s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.zsh'
+[3.284s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/colcon-core/packages/yolo_bringup)
+[3.285s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolo_bringup)
+[3.285s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup' for CMake module files
+[3.285s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup' for CMake config files
+[3.285s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_bringup', 'cmake_prefix_path')
+[3.285s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/hook/cmake_prefix_path.ps1'
+[3.286s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/hook/cmake_prefix_path.dsv'
+[3.286s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/hook/cmake_prefix_path.sh'
+[3.286s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup/bin'
+[3.286s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup/lib/pkgconfig/yolo_bringup.pc'
+[3.287s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup/lib/python3.12/site-packages'
+[3.287s] Level 1:colcon.colcon_core.environment:checking '/home/karlo-jularic/ros2_ws/install/yolo_bringup/bin'
+[3.287s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.ps1'
+[3.287s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.dsv'
+[3.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.sh'
+[3.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.bash'
+[3.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.zsh'
+[3.289s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/karlo-jularic/ros2_ws/install/yolo_bringup/share/colcon-core/packages/yolo_bringup)
+[3.289s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.289s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.289s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.289s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.295s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.295s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.295s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.306s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.306s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/karlo-jularic/ros2_ws/install/local_setup.ps1'
+[3.307s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/karlo-jularic/ros2_ws/install/_local_setup_util_ps1.py'
+[3.308s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/karlo-jularic/ros2_ws/install/setup.ps1'
+[3.309s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/karlo-jularic/ros2_ws/install/local_setup.sh'
+[3.309s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/karlo-jularic/ros2_ws/install/_local_setup_util_sh.py'
+[3.309s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/karlo-jularic/ros2_ws/install/setup.sh'
+[3.310s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/karlo-jularic/ros2_ws/install/local_setup.bash'
+[3.310s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/karlo-jularic/ros2_ws/install/setup.bash'
+[3.311s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/karlo-jularic/ros2_ws/install/local_setup.zsh'
+[3.311s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/karlo-jularic/ros2_ws/install/setup.zsh'

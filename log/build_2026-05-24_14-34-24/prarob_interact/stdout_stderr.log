@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing prarob_interact.egg-info/PKG-INFO
+writing dependency_links to prarob_interact.egg-info/dependency_links.txt
+writing entry points to prarob_interact.egg-info/entry_points.txt
+writing requirements to prarob_interact.egg-info/requires.txt
+writing top-level names to prarob_interact.egg-info/top_level.txt
+reading manifest file 'prarob_interact.egg-info/SOURCES.txt'
+writing manifest file 'prarob_interact.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob-interact.egg-link (link to .)
+Installing text_interface script to /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/prarob_interact
+
+Installed /home/karlo-jularic/ros2_ws/build/prarob_interact
+running symlink_data
+symbolically linking /home/karlo-jularic/ros2_ws/build/prarob_interact/resource/prarob_interact -> /home/karlo-jularic/ros2_ws/install/prarob_interact/share/ament_index/resource_index/packages
+symbolically linking /home/karlo-jularic/ros2_ws/build/prarob_interact/package.xml -> /home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact

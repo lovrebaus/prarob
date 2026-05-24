@@ -1,0 +1,21 @@
+[1.828s] Invoking command in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_processing': CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/home/karlo-jularic/ros2_ws/install/yolo_bringup:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_processing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/yolo_processing build --build-base /home/karlo-jularic/ros2_ws/build/yolo_processing/build install --record /home/karlo-jularic/ros2_ws/build/yolo_processing/install.log --single-version-externally-managed install_data
+[2.294s] running egg_info
+[2.331s] writing ../../../build/yolo_processing/yolo_processing.egg-info/PKG-INFO
+[2.335s] writing dependency_links to ../../../build/yolo_processing/yolo_processing.egg-info/dependency_links.txt
+[2.336s] writing entry points to ../../../build/yolo_processing/yolo_processing.egg-info/entry_points.txt
+[2.336s] writing requirements to ../../../build/yolo_processing/yolo_processing.egg-info/requires.txt
+[2.337s] writing top-level names to ../../../build/yolo_processing/yolo_processing.egg-info/top_level.txt
+[2.409s] reading manifest file '../../../build/yolo_processing/yolo_processing.egg-info/SOURCES.txt'
+[2.410s] writing manifest file '../../../build/yolo_processing/yolo_processing.egg-info/SOURCES.txt'
+[2.411s] running build
+[2.411s] running build_py
+[2.412s] running install
+[2.422s] running install_lib
+[2.462s] running install_data
+[2.462s] running install_egg_info
+[2.505s] removing '/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages/yolo_processing-0.0.0-py3.12.egg-info' (and everything under it)
+[2.506s] Copying ../../../build/yolo_processing/yolo_processing.egg-info to /home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages/yolo_processing-0.0.0-py3.12.egg-info
+[2.508s] running install_scripts
+[2.765s] Installing yolo_processor_node script to /home/karlo-jularic/ros2_ws/install/yolo_processing/lib/yolo_processing
+[2.768s] writing list of installed files to '/home/karlo-jularic/ros2_ws/build/yolo_processing/install.log'
+[2.815s] Invoked command in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_processing' returned '0': CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/home/karlo-jularic/ros2_ws/install/yolo_bringup:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_processing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/yolo_processing build --build-base /home/karlo-jularic/ros2_ws/build/yolo_processing/build install --record /home/karlo-jularic/ros2_ws/build/yolo_processing/install.log --single-version-externally-managed install_data

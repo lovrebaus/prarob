@@ -1,0 +1,2 @@
+[console_scripts]
+yolo_processor_node = yolo_processing.yolo_processor_node:main

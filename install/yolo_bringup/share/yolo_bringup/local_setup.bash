@@ -1,0 +1,1 @@
+/home/karlo-jularic/ros2_ws/build/yolo_bringup/ament_cmake_environment_hooks/local_setup.bash

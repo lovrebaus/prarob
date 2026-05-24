@@ -1,0 +1,50 @@
+running egg_info
+creating ../../build/prarob_interact/prarob_interact.egg-info
+writing ../../build/prarob_interact/prarob_interact.egg-info/PKG-INFO
+writing dependency_links to ../../build/prarob_interact/prarob_interact.egg-info/dependency_links.txt
+writing entry points to ../../build/prarob_interact/prarob_interact.egg-info/entry_points.txt
+writing requirements to ../../build/prarob_interact/prarob_interact.egg-info/requires.txt
+writing top-level names to ../../build/prarob_interact/prarob_interact.egg-info/top_level.txt
+writing manifest file '../../build/prarob_interact/prarob_interact.egg-info/SOURCES.txt'
+reading manifest file '../../build/prarob_interact/prarob_interact.egg-info/SOURCES.txt'
+writing manifest file '../../build/prarob_interact/prarob_interact.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/karlo-jularic/ros2_ws/build/prarob_interact/build
+creating /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib
+creating /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact
+copying prarob_interact/tools.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact
+copying prarob_interact/__init__.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact
+copying prarob_interact/text_interface.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact
+copying prarob_interact/ros2_introspection.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact
+copying prarob_interact/config.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact
+copying prarob_interact/agent.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact
+copying prarob_interact/kinematics.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact
+running install
+running install_lib
+creating /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact
+copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/tools.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact
+copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/__init__.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact
+copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/text_interface.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact
+copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/ros2_introspection.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact
+copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/config.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact
+copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/agent.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact
+copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/kinematics.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact
+byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/tools.py to tools.cpython-312.pyc
+byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/text_interface.py to text_interface.cpython-312.pyc
+byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/ros2_introspection.py to ros2_introspection.cpython-312.pyc
+byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/config.py to config.cpython-312.pyc
+byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/agent.py to agent.cpython-312.pyc
+byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/kinematics.py to kinematics.cpython-312.pyc
+running install_data
+creating /home/karlo-jularic/ros2_ws/install/prarob_interact/share/ament_index
+creating /home/karlo-jularic/ros2_ws/install/prarob_interact/share/ament_index/resource_index
+creating /home/karlo-jularic/ros2_ws/install/prarob_interact/share/ament_index/resource_index/packages
+copying resource/prarob_interact -> /home/karlo-jularic/ros2_ws/install/prarob_interact/share/ament_index/resource_index/packages
+copying package.xml -> /home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact
+running install_egg_info
+Copying ../../build/prarob_interact/prarob_interact.egg-info to /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact-0.0.0-py3.12.egg-info
+running install_scripts
+Installing text_interface script to /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/prarob_interact
+writing list of installed files to '/home/karlo-jularic/ros2_ws/build/prarob_interact/install.log'

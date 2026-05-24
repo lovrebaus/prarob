@@ -1,0 +1,1 @@
+/home/karlo-jularic/ros2_ws/src/ros2_prarob/launch/prarob_manipulator.launch.py

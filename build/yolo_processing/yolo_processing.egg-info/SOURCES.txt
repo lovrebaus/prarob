@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+launch/draw_detections.launch.py
+resource/yolo_processing
+yolo_processing/__init__.py
+yolo_processing/yolo_processor_node.py
+yolo_processing.egg-info/PKG-INFO
+yolo_processing.egg-info/SOURCES.txt
+yolo_processing.egg-info/dependency_links.txt
+yolo_processing.egg-info/entry_points.txt
+yolo_processing.egg-info/requires.txt
+yolo_processing.egg-info/top_level.txt
+yolo_processing.egg-info/zip-safe

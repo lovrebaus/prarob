@@ -1,0 +1,30 @@
+[0.591s] Invoking command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/ros2_prarob -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/ros2_prarob
+[0.604s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.813s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.819s] -- Found robot_state_publisher: 3.3.3 (/opt/ros/jazzy/share/robot_state_publisher/cmake)
+[0.844s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.852s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.862s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.874s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.935s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.936s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.000s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.242s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[1.242s]   By not providing "Findxacro.cmake" in CMAKE_MODULE_PATH this project has
+[1.242s]   asked CMake to find a package configuration file provided by "xacro", but
+[1.242s]   CMake did not find one.
+[1.242s] 
+[1.243s]   Could not find a package configuration file provided by "xacro" with any of
+[1.243s]   the following names:
+[1.243s] 
+[1.243s]     xacroConfig.cmake
+[1.243s]     xacro-config.cmake
+[1.243s] 
+[1.243s]   Add the installation prefix of "xacro" to CMAKE_PREFIX_PATH or set
+[1.243s]   "xacro_DIR" to a directory containing one of the above files.  If "xacro"
+[1.243s]   provides a separate development package or SDK, be sure it has been
+[1.243s]   installed.
+[1.243s] 
+[1.243s] [0m
+[1.243s] -- Configuring incomplete, errors occurred!
+[1.255s] Invoked command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/ros2_prarob -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/ros2_prarob

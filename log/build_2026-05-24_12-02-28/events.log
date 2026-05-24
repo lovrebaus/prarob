@@ -1,0 +1,74 @@
+[0.000000] (-) TimerEvent: {}
+[0.000128] (-) JobUnselected: {'identifier': 'prarob_calib'}
+[0.000180] (-) JobUnselected: {'identifier': 'yolo_bringup'}
+[0.000209] (-) JobUnselected: {'identifier': 'yolo_msgs'}
+[0.000235] (-) JobUnselected: {'identifier': 'yolo_processing'}
+[0.000259] (-) JobUnselected: {'identifier': 'yolo_ros'}
+[0.000285] (prarob_interact) JobQueued: {'identifier': 'prarob_interact', 'dependencies': OrderedDict()}
+[0.000803] (prarob_interact) JobStarted: {'identifier': 'prarob_interact'}
+[0.099863] (-) TimerEvent: {}
+[0.200122] (-) TimerEvent: {}
+[0.300386] (-) TimerEvent: {}
+[0.400644] (-) TimerEvent: {}
+[0.500904] (-) TimerEvent: {}
+[0.601718] (-) TimerEvent: {}
+[0.701979] (-) TimerEvent: {}
+[0.743517] (prarob_interact) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/prarob_interact', 'build', '--build-base', '/home/karlo-jularic/ros2_ws/build/prarob_interact/build', 'install', '--record', '/home/karlo-jularic/ros2_ws/build/prarob_interact/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/karlo-jularic/ros2_ws/src/prarob_interact', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'karlo-jularic', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/karlo-jularic', 'OLDPWD': '/home/karlo-jularic/ros2_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'PS1': '(venv) \\[\\e]0;\\u@\\h: \\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$', 'SYSTEMD_EXEC_PID': '5198', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'karlo-jularic', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'karlo-jularic', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/home/karlo-jularic/ros2_ws/src/venv/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/karlo-jularic-Lenovo-V15-G3-ABA:@/tmp/.ICE-unix/5139,unix/karlo-jularic-Lenovo-V15-G3-ABA:/tmp/.ICE-unix/5139', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/c68f424e_f668_41cf_bc88_a26aa02ca3f0', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'VIRTUAL_ENV_PROMPT': '(venv)', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.ANE1P3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.121', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUAL_ENV': '/home/karlo-jularic/ros2_ws/src/venv', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/karlo-jularic/ros2_ws/build/prarob_interact', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/karlo-jularic/ros2_ws/build/prarob_interact/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[0.802090] (-) TimerEvent: {}
+[0.902401] (-) TimerEvent: {}
+[0.968691] (prarob_interact) StdoutLine: {'line': b'running egg_info\n'}
+[0.969061] (prarob_interact) StdoutLine: {'line': b'creating ../../build/prarob_interact/prarob_interact.egg-info\n'}
+[0.985381] (prarob_interact) StdoutLine: {'line': b'writing ../../build/prarob_interact/prarob_interact.egg-info/PKG-INFO\n'}
+[0.985693] (prarob_interact) StdoutLine: {'line': b'writing dependency_links to ../../build/prarob_interact/prarob_interact.egg-info/dependency_links.txt\n'}
+[0.985839] (prarob_interact) StdoutLine: {'line': b'writing entry points to ../../build/prarob_interact/prarob_interact.egg-info/entry_points.txt\n'}
+[0.986037] (prarob_interact) StdoutLine: {'line': b'writing requirements to ../../build/prarob_interact/prarob_interact.egg-info/requires.txt\n'}
+[0.986152] (prarob_interact) StdoutLine: {'line': b'writing top-level names to ../../build/prarob_interact/prarob_interact.egg-info/top_level.txt\n'}
+[0.986241] (prarob_interact) StdoutLine: {'line': b"writing manifest file '../../build/prarob_interact/prarob_interact.egg-info/SOURCES.txt'\n"}
+[1.002499] (-) TimerEvent: {}
+[1.020751] (prarob_interact) StdoutLine: {'line': b"reading manifest file '../../build/prarob_interact/prarob_interact.egg-info/SOURCES.txt'\n"}
+[1.021222] (prarob_interact) StdoutLine: {'line': b"writing manifest file '../../build/prarob_interact/prarob_interact.egg-info/SOURCES.txt'\n"}
+[1.021474] (prarob_interact) StdoutLine: {'line': b'running build\n'}
+[1.021612] (prarob_interact) StdoutLine: {'line': b'running build_py\n'}
+[1.021782] (prarob_interact) StdoutLine: {'line': b'creating /home/karlo-jularic/ros2_ws/build/prarob_interact/build\n'}
+[1.021873] (prarob_interact) StdoutLine: {'line': b'creating /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib\n'}
+[1.021955] (prarob_interact) StdoutLine: {'line': b'creating /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact\n'}
+[1.022077] (prarob_interact) StdoutLine: {'line': b'copying prarob_interact/tools.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact\n'}
+[1.022165] (prarob_interact) StdoutLine: {'line': b'copying prarob_interact/__init__.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact\n'}
+[1.022299] (prarob_interact) StdoutLine: {'line': b'copying prarob_interact/text_interface.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact\n'}
+[1.022384] (prarob_interact) StdoutLine: {'line': b'copying prarob_interact/ros2_introspection.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact\n'}
+[1.022461] (prarob_interact) StdoutLine: {'line': b'copying prarob_interact/config.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact\n'}
+[1.022599] (prarob_interact) StdoutLine: {'line': b'copying prarob_interact/agent.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact\n'}
+[1.022683] (prarob_interact) StdoutLine: {'line': b'copying prarob_interact/kinematics.py -> /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact\n'}
+[1.022791] (prarob_interact) StdoutLine: {'line': b'running install\n'}
+[1.027429] (prarob_interact) StdoutLine: {'line': b'running install_lib\n'}
+[1.044823] (prarob_interact) StdoutLine: {'line': b'creating /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact\n'}
+[1.045086] (prarob_interact) StdoutLine: {'line': b'copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/tools.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact\n'}
+[1.045263] (prarob_interact) StdoutLine: {'line': b'copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/__init__.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact\n'}
+[1.045373] (prarob_interact) StdoutLine: {'line': b'copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/text_interface.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact\n'}
+[1.045562] (prarob_interact) StdoutLine: {'line': b'copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/ros2_introspection.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact\n'}
+[1.045664] (prarob_interact) StdoutLine: {'line': b'copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/config.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact\n'}
+[1.045759] (prarob_interact) StdoutLine: {'line': b'copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/agent.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact\n'}
+[1.045845] (prarob_interact) StdoutLine: {'line': b'copying /home/karlo-jularic/ros2_ws/build/prarob_interact/build/lib/prarob_interact/kinematics.py -> /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact\n'}
+[1.045986] (prarob_interact) StdoutLine: {'line': b'byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/tools.py to tools.cpython-312.pyc\n'}
+[1.047269] (prarob_interact) StdoutLine: {'line': b'byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/__init__.py to __init__.cpython-312.pyc\n'}
+[1.047471] (prarob_interact) StdoutLine: {'line': b'byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/text_interface.py to text_interface.cpython-312.pyc\n'}
+[1.048348] (prarob_interact) StdoutLine: {'line': b'byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/ros2_introspection.py to ros2_introspection.cpython-312.pyc\n'}
+[1.049130] (prarob_interact) StdoutLine: {'line': b'byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/config.py to config.cpython-312.pyc\n'}
+[1.049394] (prarob_interact) StdoutLine: {'line': b'byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/agent.py to agent.cpython-312.pyc\n'}
+[1.049769] (prarob_interact) StdoutLine: {'line': b'byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/kinematics.py to kinematics.cpython-312.pyc\n'}
+[1.050073] (prarob_interact) StdoutLine: {'line': b'running install_data\n'}
+[1.050240] (prarob_interact) StdoutLine: {'line': b'creating /home/karlo-jularic/ros2_ws/install/prarob_interact/share/ament_index\n'}
+[1.050325] (prarob_interact) StdoutLine: {'line': b'creating /home/karlo-jularic/ros2_ws/install/prarob_interact/share/ament_index/resource_index\n'}
+[1.050452] (prarob_interact) StdoutLine: {'line': b'creating /home/karlo-jularic/ros2_ws/install/prarob_interact/share/ament_index/resource_index/packages\n'}
+[1.050540] (prarob_interact) StdoutLine: {'line': b'copying resource/prarob_interact -> /home/karlo-jularic/ros2_ws/install/prarob_interact/share/ament_index/resource_index/packages\n'}
+[1.050679] (prarob_interact) StdoutLine: {'line': b'copying package.xml -> /home/karlo-jularic/ros2_ws/install/prarob_interact/share/prarob_interact\n'}
+[1.050757] (prarob_interact) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.068906] (prarob_interact) StdoutLine: {'line': b'Copying ../../build/prarob_interact/prarob_interact.egg-info to /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob_interact-0.0.0-py3.12.egg-info\n'}
+[1.069760] (prarob_interact) StdoutLine: {'line': b'running install_scripts\n'}
+[1.102607] (-) TimerEvent: {}
+[1.187815] (prarob_interact) StdoutLine: {'line': b'Installing text_interface script to /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/prarob_interact\n'}
+[1.188115] (prarob_interact) StdoutLine: {'line': b"writing list of installed files to '/home/karlo-jularic/ros2_ws/build/prarob_interact/install.log'\n"}
+[1.202740] (-) TimerEvent: {}
+[1.213974] (prarob_interact) CommandEnded: {'returncode': 0}
+[1.226524] (prarob_interact) JobEnded: {'identifier': 'prarob_interact', 'rc': 0}
+[1.227008] (-) EventReactorShutdown: {}

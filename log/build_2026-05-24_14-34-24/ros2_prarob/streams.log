@@ -1,0 +1,44 @@
+[0.411s] Invoking command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/ros2_prarob -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/ros2_prarob
+[0.470s] -- The C compiler identification is GNU 13.3.0
+[0.524s] -- The CXX compiler identification is GNU 13.3.0
+[0.541s] -- Detecting C compiler ABI info
+[0.626s] -- Detecting C compiler ABI info - done
+[0.634s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.635s] -- Detecting C compile features
+[0.635s] -- Detecting C compile features - done
+[0.644s] -- Detecting CXX compiler ABI info
+[0.740s] -- Detecting CXX compiler ABI info - done
+[0.748s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.748s] -- Detecting CXX compile features
+[0.749s] -- Detecting CXX compile features - done
+[0.752s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.890s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.963s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.994s] -- Found robot_state_publisher: 3.3.3 (/opt/ros/jazzy/share/robot_state_publisher/cmake)
+[1.033s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.055s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.084s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.119s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.274s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.279s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.388s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.410s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.434s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.760s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[1.761s]   By not providing "Findxacro.cmake" in CMAKE_MODULE_PATH this project has
+[1.761s]   asked CMake to find a package configuration file provided by "xacro", but
+[1.761s]   CMake did not find one.
+[1.761s] 
+[1.761s]   Could not find a package configuration file provided by "xacro" with any of
+[1.761s]   the following names:
+[1.761s] 
+[1.761s]     xacroConfig.cmake
+[1.761s]     xacro-config.cmake
+[1.761s] 
+[1.761s]   Add the installation prefix of "xacro" to CMAKE_PREFIX_PATH or set
+[1.761s]   "xacro_DIR" to a directory containing one of the above files.  If "xacro"
+[1.761s]   provides a separate development package or SDK, be sure it has been
+[1.761s]   installed.
+[1.762s] 
+[1.762s] [0m
+[1.762s] -- Configuring incomplete, errors occurred!

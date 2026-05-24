@@ -1,0 +1,29 @@
+[0.018s] Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/yolo_msgs
+[0.421s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.421s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.422s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.422s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.422s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.422s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.422s] -- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.422s] -- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.566s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[0.737s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.967s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.969s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.349s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[1.441s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.456s] -- Configuring done (1.4s)
+[1.528s] -- Generating done (0.1s)
+[1.541s] -- Build files have been written to: /home/karlo-jularic/ros2_ws/build/yolo_msgs
+[1.551s] Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/yolo_msgs
+[1.552s] Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/yolo_msgs -- -j16 -l16
+[1.607s] failed to create symbolic link '/home/karlo-jularic/ros2_ws/build/yolo_msgs/ament_cmake_python/yolo_msgs/yolo_msgs' because existing path cannot be removed: Is a directory
+[1.607s] [  2%] Built target yolo_msgs__rs
+[1.607s] [  2%] Built target yolo_msgs__rosidl_generator_type_description
+[1.608s] gmake[2]: *** [CMakeFiles/ament_cmake_python_symlink_yolo_msgs.dir/build.make:70: CMakeFiles/ament_cmake_python_symlink_yolo_msgs] Error 1
+[1.608s] gmake[1]: *** [CMakeFiles/Makefile2:471: CMakeFiles/ament_cmake_python_symlink_yolo_msgs.dir/all] Error 2
+[1.609s] gmake[1]: *** Waiting for unfinished jobs....
+[1.651s] [ 28%] Built target yolo_msgs__rosidl_generator_c
+[1.652s] gmake: *** [Makefile:146: all] Error 2
+[1.655s] Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_msgs' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/yolo_msgs -- -j16 -l16

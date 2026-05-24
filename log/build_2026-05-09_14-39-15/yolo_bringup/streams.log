@@ -1,0 +1,50 @@
+[0.009s] Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_bringup -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/yolo_bringup
+[0.056s] -- The C compiler identification is GNU 13.3.0
+[0.103s] -- The CXX compiler identification is GNU 13.3.0
+[0.118s] -- Detecting C compiler ABI info
+[0.194s] -- Detecting C compiler ABI info - done
+[0.202s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.202s] -- Detecting C compile features
+[0.202s] -- Detecting C compile features - done
+[0.211s] -- Detecting CXX compiler ABI info
+[0.295s] -- Detecting CXX compiler ABI info - done
+[0.302s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.302s] -- Detecting CXX compile features
+[0.303s] -- Detecting CXX compile features - done
+[0.305s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.423s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.574s] -- Configuring done (0.6s)
+[0.577s] -- Generating done (0.0s)
+[0.578s] -- Build files have been written to: /home/karlo-jularic/ros2_ws/build/yolo_bringup
+[0.583s] Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup' returned '0': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_bringup -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/yolo_bringup
+[0.584s] Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/yolo_bringup -- -j16 -l16
+[0.622s] Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup' returned '0': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/yolo_bringup -- -j16 -l16
+[0.623s] Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/build/yolo_bringup
+[0.633s] -- Install configuration: ""
+[0.633s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup//launch
+[0.633s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup//launch/yolo-world.launch.py
+[0.633s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup//launch/yolov9.launch.py
+[0.633s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup//launch/yolo.launch.py
+[0.633s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup//launch/yolov5.launch.py
+[0.633s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup//launch/yoloe.launch.py
+[0.634s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup//launch/yolov12.launch.py
+[0.634s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup//launch/yolov8.launch.py
+[0.634s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup//launch/yolov10.launch.py
+[0.634s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup//launch/yolov26.launch.py
+[0.634s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup//launch/yolov11.launch.py
+[0.634s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/ament_index/resource_index/package_run_dependencies/yolo_bringup
+[0.634s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/ament_index/resource_index/parent_prefix_path/yolo_bringup
+[0.634s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/environment/ament_prefix_path.sh
+[0.634s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/environment/ament_prefix_path.dsv
+[0.635s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/environment/path.sh
+[0.635s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/environment/path.dsv
+[0.635s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/local_setup.bash
+[0.635s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/local_setup.sh
+[0.635s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/local_setup.zsh
+[0.635s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/local_setup.dsv
+[0.635s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.dsv
+[0.636s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/ament_index/resource_index/packages/yolo_bringup
+[0.636s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/cmake/yolo_bringupConfig.cmake
+[0.636s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/cmake/yolo_bringupConfig-version.cmake
+[0.636s] -- Installing: /home/karlo-jularic/ros2_ws/install/yolo_bringup/share/yolo_bringup/package.xml
+[0.639s] Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_bringup' returned '0': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/build/yolo_bringup

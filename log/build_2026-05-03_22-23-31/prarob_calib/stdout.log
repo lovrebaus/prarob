@@ -1,0 +1,43 @@
+running egg_info
+creating ../../build/prarob_calib/prarob_calib.egg-info
+writing ../../build/prarob_calib/prarob_calib.egg-info/PKG-INFO
+writing dependency_links to ../../build/prarob_calib/prarob_calib.egg-info/dependency_links.txt
+writing entry points to ../../build/prarob_calib/prarob_calib.egg-info/entry_points.txt
+writing requirements to ../../build/prarob_calib/prarob_calib.egg-info/requires.txt
+writing top-level names to ../../build/prarob_calib/prarob_calib.egg-info/top_level.txt
+writing manifest file '../../build/prarob_calib/prarob_calib.egg-info/SOURCES.txt'
+reading manifest file '../../build/prarob_calib/prarob_calib.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/prarob_calib/prarob_calib.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/karlo-jularic/ros2_ws/build/prarob_calib/build
+creating /home/karlo-jularic/ros2_ws/build/prarob_calib/build/lib
+creating /home/karlo-jularic/ros2_ws/build/prarob_calib/build/lib/prarob_calib
+copying prarob_calib/__init__.py -> /home/karlo-jularic/ros2_ws/build/prarob_calib/build/lib/prarob_calib
+copying prarob_calib/camera_to_world.py -> /home/karlo-jularic/ros2_ws/build/prarob_calib/build/lib/prarob_calib
+running install
+running install_lib
+creating /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages/prarob_calib
+copying /home/karlo-jularic/ros2_ws/build/prarob_calib/build/lib/prarob_calib/__init__.py -> /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages/prarob_calib
+copying /home/karlo-jularic/ros2_ws/build/prarob_calib/build/lib/prarob_calib/camera_to_world.py -> /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages/prarob_calib
+byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages/prarob_calib/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages/prarob_calib/camera_to_world.py to camera_to_world.cpython-312.pyc
+running install_data
+creating /home/karlo-jularic/ros2_ws/install/prarob_calib/share/ament_index
+creating /home/karlo-jularic/ros2_ws/install/prarob_calib/share/ament_index/resource_index
+creating /home/karlo-jularic/ros2_ws/install/prarob_calib/share/ament_index/resource_index/packages
+copying resource/prarob_calib -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/ament_index/resource_index/packages
+copying package.xml -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib
+creating /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/launch
+copying launch/camera_calib.launch.py -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/launch
+copying launch/camera_world.launch.py -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/launch
+creating /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/config
+copying config/camera_calibration_params.yaml -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/config
+copying config/camera_params.yaml -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/config
+copying config/logitech_calib.yaml -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/config
+running install_egg_info
+Copying ../../build/prarob_calib/prarob_calib.egg-info to /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages/prarob_calib-0.0.0-py3.12.egg-info
+running install_scripts
+Installing cam_to_world script to /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/prarob_calib
+writing list of installed files to '/home/karlo-jularic/ros2_ws/build/prarob_calib/install.log'

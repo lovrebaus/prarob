@@ -1,0 +1,68 @@
+[0.000000] (-) TimerEvent: {}
+[0.000256] (-) JobUnselected: {'identifier': 'prarob_calib'}
+[0.000320] (-) JobUnselected: {'identifier': 'yolo_bringup'}
+[0.000363] (-) JobUnselected: {'identifier': 'yolo_msgs'}
+[0.000539] (-) JobUnselected: {'identifier': 'yolo_ros'}
+[0.000588] (yolo_processing) JobQueued: {'identifier': 'yolo_processing', 'dependencies': OrderedDict({'yolo_msgs': '/home/karlo-jularic/ros2_ws/install/yolo_msgs'})}
+[0.002100] (yolo_processing) JobStarted: {'identifier': 'yolo_processing'}
+[0.099278] (-) TimerEvent: {}
+[0.201198] (-) TimerEvent: {}
+[0.302033] (-) TimerEvent: {}
+[0.402884] (-) TimerEvent: {}
+[0.505102] (-) TimerEvent: {}
+[0.606871] (-) TimerEvent: {}
+[0.707714] (-) TimerEvent: {}
+[0.808114] (-) TimerEvent: {}
+[0.908630] (-) TimerEvent: {}
+[1.008996] (-) TimerEvent: {}
+[1.109715] (-) TimerEvent: {}
+[1.210254] (-) TimerEvent: {}
+[1.310843] (-) TimerEvent: {}
+[1.411486] (-) TimerEvent: {}
+[1.512048] (-) TimerEvent: {}
+[1.612447] (-) TimerEvent: {}
+[1.712937] (-) TimerEvent: {}
+[1.813564] (-) TimerEvent: {}
+[1.913990] (-) TimerEvent: {}
+[2.014525] (-) TimerEvent: {}
+[2.114908] (-) TimerEvent: {}
+[2.215629] (-) TimerEvent: {}
+[2.316243] (-) TimerEvent: {}
+[2.348422] (yolo_processing) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/yolo_processing', 'build', '--build-base', '/home/karlo-jularic/ros2_ws/build/yolo_processing/build', 'install', '--record', '/home/karlo-jularic/ros2_ws/build/yolo_processing/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_processing', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'karlo-jularic', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/karlo-jularic', 'OLDPWD': '/home/karlo-jularic', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'PS1': '(yolo-ros) \\[\\e]0;\\u@\\h: \\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$', 'SYSTEMD_EXEC_PID': '3503', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/karlo-jularic/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'karlo-jularic', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'karlo-jularic', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/home/karlo-jularic/ros2_ws/src/prarob_yolo/.venv/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/karlo-jularic-Lenovo-V15-G3-ABA:@/tmp/.ICE-unix/3443,unix/karlo-jularic-Lenovo-V15-G3-ABA:/tmp/.ICE-unix/3443', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0e91f688_9983_450f_a5b0_a17e56aba3fa', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'VIRTUAL_ENV_PROMPT': 'yolo-ros', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.7ZSJP3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.112', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/karlo-jularic/ros2_ws/install/yolo_bringup:/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_processing:/home/karlo-jularic/ros2_ws/install/yolo_msgs:/home/karlo-jularic/ros2_ws/install/prarob_calib:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VIRTUAL_ENV': '/home/karlo-jularic/ros2_ws/src/prarob_yolo/.venv', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/karlo-jularic/ros2_ws/build/yolo_processing', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/karlo-jularic/ros2_ws/build/yolo_processing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/karlo-jularic/ros2_ws/install/yolo_msgs:/home/karlo-jularic/ros2_ws/install/yolo_bringup:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[2.416545] (-) TimerEvent: {}
+[2.517121] (-) TimerEvent: {}
+[2.617595] (-) TimerEvent: {}
+[2.718183] (-) TimerEvent: {}
+[2.818866] (-) TimerEvent: {}
+[2.898786] (yolo_processing) StdoutLine: {'line': b'running egg_info\n'}
+[2.919097] (-) TimerEvent: {}
+[2.945976] (yolo_processing) StdoutLine: {'line': b'writing ../../../build/yolo_processing/yolo_processing.egg-info/PKG-INFO\n'}
+[2.949735] (yolo_processing) StdoutLine: {'line': b'writing dependency_links to ../../../build/yolo_processing/yolo_processing.egg-info/dependency_links.txt\n'}
+[2.950218] (yolo_processing) StdoutLine: {'line': b'writing entry points to ../../../build/yolo_processing/yolo_processing.egg-info/entry_points.txt\n'}
+[2.950504] (yolo_processing) StdoutLine: {'line': b'writing requirements to ../../../build/yolo_processing/yolo_processing.egg-info/requires.txt\n'}
+[2.950693] (yolo_processing) StdoutLine: {'line': b'writing top-level names to ../../../build/yolo_processing/yolo_processing.egg-info/top_level.txt\n'}
+[3.019266] (-) TimerEvent: {}
+[3.059694] (yolo_processing) StdoutLine: {'line': b"reading manifest file '../../../build/yolo_processing/yolo_processing.egg-info/SOURCES.txt'\n"}
+[3.062717] (yolo_processing) StdoutLine: {'line': b"writing manifest file '../../../build/yolo_processing/yolo_processing.egg-info/SOURCES.txt'\n"}
+[3.063259] (yolo_processing) StdoutLine: {'line': b'running build\n'}
+[3.063400] (yolo_processing) StdoutLine: {'line': b'running build_py\n'}
+[3.063783] (yolo_processing) StdoutLine: {'line': b'copying yolo_processing/yolo_processor_node.py -> /home/karlo-jularic/ros2_ws/build/yolo_processing/build/lib/yolo_processing\n'}
+[3.064392] (yolo_processing) StdoutLine: {'line': b'running install\n'}
+[3.084573] (yolo_processing) StdoutLine: {'line': b'running install_lib\n'}
+[3.119623] (-) TimerEvent: {}
+[3.137974] (yolo_processing) StdoutLine: {'line': b'copying /home/karlo-jularic/ros2_ws/build/yolo_processing/build/lib/yolo_processing/yolo_processor_node.py -> /home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages/yolo_processing\n'}
+[3.138820] (yolo_processing) StdoutLine: {'line': b'byte-compiling /home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages/yolo_processing/yolo_processor_node.py to yolo_processor_node.cpython-312.pyc\n'}
+[3.141004] (yolo_processing) StdoutLine: {'line': b'running install_data\n'}
+[3.141261] (yolo_processing) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.192667] (yolo_processing) StdoutLine: {'line': b"removing '/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages/yolo_processing-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[3.193609] (yolo_processing) StdoutLine: {'line': b'Copying ../../../build/yolo_processing/yolo_processing.egg-info to /home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages/yolo_processing-0.0.0-py3.12.egg-info\n'}
+[3.195578] (yolo_processing) StdoutLine: {'line': b'running install_scripts\n'}
+[3.219708] (-) TimerEvent: {}
+[3.320038] (-) TimerEvent: {}
+[3.420380] (-) TimerEvent: {}
+[3.459056] (yolo_processing) StdoutLine: {'line': b'Installing yolo_processor_node script to /home/karlo-jularic/ros2_ws/install/yolo_processing/lib/yolo_processing\n'}
+[3.459464] (yolo_processing) StdoutLine: {'line': b"writing list of installed files to '/home/karlo-jularic/ros2_ws/build/yolo_processing/install.log'\n"}
+[3.520736] (-) TimerEvent: {}
+[3.523110] (yolo_processing) CommandEnded: {'returncode': 0}
+[3.554448] (yolo_processing) JobEnded: {'identifier': 'yolo_processing', 'rc': 0}
+[3.556383] (-) EventReactorShutdown: {}

@@ -1,0 +1,1 @@
+/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_msgs/msg/Point2D.msg

@@ -1,0 +1,20 @@
+[1.202s] Invoking command in '/home/karlo-jularic/ros2_ws/build/yolo_processing': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_processing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/yolo_processing/build --no-deps symlink_data --force
+[1.564s] running develop
+[1.793s] running egg_info
+[1.817s] writing yolo_processing.egg-info/PKG-INFO
+[1.817s] writing dependency_links to yolo_processing.egg-info/dependency_links.txt
+[1.817s] writing entry points to yolo_processing.egg-info/entry_points.txt
+[1.817s] writing requirements to yolo_processing.egg-info/requires.txt
+[1.818s] writing top-level names to yolo_processing.egg-info/top_level.txt
+[1.862s] reading manifest file 'yolo_processing.egg-info/SOURCES.txt'
+[1.863s] writing manifest file 'yolo_processing.egg-info/SOURCES.txt'
+[1.886s] running build_ext
+[1.887s] Creating /home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages/yolo-processing.egg-link (link to .)
+[1.887s] Installing yolo_processor_node script to /home/karlo-jularic/ros2_ws/install/yolo_processing/lib/yolo_processing
+[1.887s] 
+[1.887s] Installed /home/karlo-jularic/ros2_ws/build/yolo_processing
+[1.888s] running symlink_data
+[1.888s] symbolically linking /home/karlo-jularic/ros2_ws/build/yolo_processing/resource/yolo_processing -> /home/karlo-jularic/ros2_ws/install/yolo_processing/share/ament_index/resource_index/packages
+[1.888s] symbolically linking /home/karlo-jularic/ros2_ws/build/yolo_processing/package.xml -> /home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing
+[1.888s] symbolically linking /home/karlo-jularic/ros2_ws/build/yolo_processing/launch/draw_detections.launch.py -> /home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/launch
+[1.935s] Invoked command in '/home/karlo-jularic/ros2_ws/build/yolo_processing' returned '0': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/karlo-jularic/ros2_ws/build/yolo_processing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/yolo_processing/build --no-deps symlink_data --force

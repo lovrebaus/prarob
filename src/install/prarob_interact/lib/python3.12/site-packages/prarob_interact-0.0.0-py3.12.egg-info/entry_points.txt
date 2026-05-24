@@ -1,0 +1,2 @@
+[console_scripts]
+text_interface = prarob_interact.text_interface:main

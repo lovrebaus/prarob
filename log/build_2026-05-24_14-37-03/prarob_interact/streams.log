@@ -1,0 +1,17 @@
+[1.155s] Invoking command in '/home/karlo-jularic/ros2_ws/build/prarob_interact': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/build/prarob_interact/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/prarob_interact/build --no-deps symlink_data
+[1.543s] running develop
+[1.813s] running egg_info
+[1.840s] writing prarob_interact.egg-info/PKG-INFO
+[1.840s] writing dependency_links to prarob_interact.egg-info/dependency_links.txt
+[1.840s] writing entry points to prarob_interact.egg-info/entry_points.txt
+[1.840s] writing requirements to prarob_interact.egg-info/requires.txt
+[1.840s] writing top-level names to prarob_interact.egg-info/top_level.txt
+[1.894s] reading manifest file 'prarob_interact.egg-info/SOURCES.txt'
+[1.895s] writing manifest file 'prarob_interact.egg-info/SOURCES.txt'
+[1.922s] running build_ext
+[1.922s] Creating /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages/prarob-interact.egg-link (link to .)
+[1.922s] Installing text_interface script to /home/karlo-jularic/ros2_ws/install/prarob_interact/lib/prarob_interact
+[1.923s] 
+[1.923s] Installed /home/karlo-jularic/ros2_ws/build/prarob_interact
+[1.923s] running symlink_data
+[1.968s] Invoked command in '/home/karlo-jularic/ros2_ws/build/prarob_interact' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/build/prarob_interact/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/prarob_interact/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/karlo-jularic/ros2_ws/build/prarob_interact/build --no-deps symlink_data

@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing yolo_processing.egg-info/PKG-INFO
+writing dependency_links to yolo_processing.egg-info/dependency_links.txt
+writing entry points to yolo_processing.egg-info/entry_points.txt
+writing requirements to yolo_processing.egg-info/requires.txt
+writing top-level names to yolo_processing.egg-info/top_level.txt
+reading manifest file 'yolo_processing.egg-info/SOURCES.txt'
+writing manifest file 'yolo_processing.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/karlo-jularic/ros2_ws/install/yolo_processing/lib/python3.12/site-packages/yolo-processing.egg-link (link to .)
+Installing yolo_processor_node script to /home/karlo-jularic/ros2_ws/install/yolo_processing/lib/yolo_processing
+
+Installed /home/karlo-jularic/ros2_ws/build/yolo_processing
+running symlink_data
+symbolically linking /home/karlo-jularic/ros2_ws/build/yolo_processing/resource/yolo_processing -> /home/karlo-jularic/ros2_ws/install/yolo_processing/share/ament_index/resource_index/packages
+symbolically linking /home/karlo-jularic/ros2_ws/build/yolo_processing/package.xml -> /home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing
+symbolically linking /home/karlo-jularic/ros2_ws/build/yolo_processing/launch/draw_detections.launch.py -> /home/karlo-jularic/ros2_ws/install/yolo_processing/share/yolo_processing/launch

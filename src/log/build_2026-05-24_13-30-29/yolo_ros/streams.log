@@ -1,0 +1,24 @@
+[2.228s] Invoking command in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_ros': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/karlo-jularic/ros2_ws/src/build/yolo_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_ros build --build-base /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build install --record /home/karlo-jularic/ros2_ws/src/build/yolo_ros/install.log --single-version-externally-managed install_data
+[2.765s] running egg_info
+[2.809s] writing ../../build/yolo_ros/yolo_ros.egg-info/PKG-INFO
+[2.809s] writing dependency_links to ../../build/yolo_ros/yolo_ros.egg-info/dependency_links.txt
+[2.809s] writing entry points to ../../build/yolo_ros/yolo_ros.egg-info/entry_points.txt
+[2.810s] writing requirements to ../../build/yolo_ros/yolo_ros.egg-info/requires.txt
+[2.810s] writing top-level names to ../../build/yolo_ros/yolo_ros.egg-info/top_level.txt
+[2.885s] reading manifest file '../../build/yolo_ros/yolo_ros.egg-info/SOURCES.txt'
+[2.886s] writing manifest file '../../build/yolo_ros/yolo_ros.egg-info/SOURCES.txt'
+[2.886s] running build
+[2.886s] running build_py
+[2.887s] running install
+[2.896s] running install_lib
+[2.945s] running install_data
+[2.945s] running install_egg_info
+[2.990s] removing '/home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros-4.6.0-py3.12.egg-info' (and everything under it)
+[2.991s] Copying ../../build/yolo_ros/yolo_ros.egg-info to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages/yolo_ros-4.6.0-py3.12.egg-info
+[2.993s] running install_scripts
+[3.248s] Installing debug_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[3.248s] Installing detect_3d_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[3.248s] Installing tracking_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[3.249s] Installing yolo_node script to /home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/yolo_ros
+[3.249s] writing list of installed files to '/home/karlo-jularic/ros2_ws/src/build/yolo_ros/install.log'
+[3.340s] Invoked command in '/home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_ros' returned '0': AMENT_PREFIX_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib:${LD_LIBRARY_PATH} PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/karlo-jularic/ros2_ws/src/build/yolo_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/src/install/yolo_ros/lib/python3.12/site-packages:/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_ros build --build-base /home/karlo-jularic/ros2_ws/src/build/yolo_ros/build install --record /home/karlo-jularic/ros2_ws/src/build/yolo_ros/install.log --single-version-externally-managed install_data

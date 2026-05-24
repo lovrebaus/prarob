@@ -1,0 +1,1 @@
+/home/karlo-jularic/ros2_ws/build/yolo_msgs/rosidl_generator_cpp/yolo_msgs/msg/detail/vector2__traits.hpp

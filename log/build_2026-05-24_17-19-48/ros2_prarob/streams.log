@@ -1,0 +1,58 @@
+[0.019s] Invoking command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_processing:/home/karlo-jularic/ros2_ws/install/prarob_interact:/home/karlo-jularic/ros2_ws/install/prarob_calib:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/ros2_prarob -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/ros2_prarob
+[0.073s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.464s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.485s] -- Found robot_state_publisher: 3.3.3 (/opt/ros/jazzy/share/robot_state_publisher/cmake)
+[0.544s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.562s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.586s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.615s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.745s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.749s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.869s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.335s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[1.336s] -- Found rviz2: 14.1.20 (/opt/ros/jazzy/share/rviz2/cmake)
+[1.336s] -- Found ros2_control: 4.44.0 (/opt/ros/jazzy/share/ros2_control/cmake)
+[1.337s] -- Found ros2_controllers: 4.39.0 (/opt/ros/jazzy/share/ros2_controllers/cmake)
+[1.338s] -- Found dynamixel_hardware: 0.5.0 (/opt/ros/jazzy/share/dynamixel_hardware/cmake)
+[1.601s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.783s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.783s] -- Configured 'flake8' exclude dirs and/or files: 
+[1.785s] -- Added test 'lint_cmake' to check CMake code style
+[1.786s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.795s] -- Added test 'xmllint' to check XML markup files
+[1.797s] -- Configuring done (1.7s)
+[1.812s] -- Generating done (0.0s)
+[1.817s] -- Build files have been written to: /home/karlo-jularic/ros2_ws/build/ros2_prarob
+[1.833s] Invoked command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_processing:/home/karlo-jularic/ros2_ws/install/prarob_interact:/home/karlo-jularic/ros2_ws/install/prarob_calib:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/ros2_prarob -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/install/ros2_prarob
+[1.836s] Invoking command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_processing:/home/karlo-jularic/ros2_ws/install/prarob_interact:/home/karlo-jularic/ros2_ws/install/prarob_calib:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/ros2_prarob -- -j16 -l16
+[1.914s] Invoked command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_processing:/home/karlo-jularic/ros2_ws/install/prarob_interact:/home/karlo-jularic/ros2_ws/install/prarob_calib:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/build/ros2_prarob -- -j16 -l16
+[1.932s] Invoking command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_processing:/home/karlo-jularic/ros2_ws/install/prarob_interact:/home/karlo-jularic/ros2_ws/install/prarob_calib:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/build/ros2_prarob
+[1.947s] -- Install configuration: ""
+[1.948s] -- Execute custom install script
+[1.948s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/urdf/prarob_manipulator.ros2_control.xacro
+[1.949s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/urdf/prarob_manipulator.urdf.xacro
+[1.949s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/urdf/prarob_manipulator.xacro
+[1.950s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/controllers/controllers.yaml
+[1.950s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/launch/prarob_manipulator.launch.py
+[1.950s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/launch/prarob_manipulator.rviz
+[1.951s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/meshes/postolje_seminar_v1.step
+[1.951s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/meshes/postolje_seminar_v1.stl
+[1.952s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/meshes/prarob_ruka1_v1.step
+[1.952s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/meshes/ruka2_.step
+[1.952s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/lib/ros2_prarob/move_robot.py
+[1.953s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ament_index/resource_index/package_run_dependencies/ros2_prarob
+[1.953s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ament_index/resource_index/parent_prefix_path/ros2_prarob
+[1.954s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/environment/ament_prefix_path.sh
+[1.954s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/environment/ament_prefix_path.dsv
+[1.954s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/environment/path.sh
+[1.955s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/environment/path.dsv
+[1.955s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/local_setup.bash
+[1.956s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/local_setup.sh
+[1.956s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/local_setup.zsh
+[1.956s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/local_setup.dsv
+[1.957s] -- Symlinking: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.dsv
+[1.974s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ament_index/resource_index/packages/ros2_prarob
+[1.975s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/cmake/ros2_prarobConfig.cmake
+[1.975s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/cmake/ros2_prarobConfig-version.cmake
+[1.975s] -- Up-to-date symlink: /home/karlo-jularic/ros2_ws/install/ros2_prarob/share/ros2_prarob/package.xml
+[1.978s] Invoked command in '/home/karlo-jularic/ros2_ws/build/ros2_prarob' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/karlo-jularic/ros2_ws/install/yolo_ros:/home/karlo-jularic/ros2_ws/install/yolo_processing:/home/karlo-jularic/ros2_ws/install/prarob_interact:/home/karlo-jularic/ros2_ws/install/prarob_calib:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/build/ros2_prarob

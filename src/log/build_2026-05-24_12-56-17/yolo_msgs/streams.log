@@ -1,0 +1,668 @@
+[0.015s] Invoking command in '/home/karlo-jularic/ros2_ws/src/build/yolo_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_msgs -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs
+[0.220s] -- The C compiler identification is GNU 13.3.0
+[0.220s] -- The CXX compiler identification is GNU 13.3.0
+[0.220s] -- Detecting C compiler ABI info
+[0.264s] -- Detecting C compiler ABI info - done
+[0.272s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.272s] -- Detecting C compile features
+[0.272s] -- Detecting C compile features - done
+[0.281s] -- Detecting CXX compiler ABI info
+[0.368s] -- Detecting CXX compiler ABI info - done
+[0.375s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.375s] -- Detecting CXX compile features
+[0.376s] -- Detecting CXX compile features - done
+[0.381s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.510s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.612s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.618s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.669s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.717s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.722s] -- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.755s] -- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.408s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.862s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.432s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.437s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.551s] -- Found PythonExtra: /usr/bin/python3  
+[3.031s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.132s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.141s] -- Configuring done (3.1s)
+[3.193s] -- Generating done (0.0s)
+[3.204s] -- Build files have been written to: /home/karlo-jularic/ros2_ws/src/build/yolo_msgs
+[3.216s] Invoked command in '/home/karlo-jularic/ros2_ws/src/build/yolo_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/karlo-jularic/ros2_ws/src/prarob_yolo/yolo_msgs -DCMAKE_INSTALL_PREFIX=/home/karlo-jularic/ros2_ws/src/install/yolo_msgs
+[3.217s] Invoking command in '/home/karlo-jularic/ros2_ws/src/build/yolo_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/src/build/yolo_msgs -- -j16 -l16
+[3.264s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[3.264s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[3.271s] [  2%] Built target ament_cmake_python_copy_yolo_msgs
+[3.491s] running egg_info
+[3.492s] creating yolo_msgs.egg-info
+[3.515s] writing yolo_msgs.egg-info/PKG-INFO
+[3.516s] writing dependency_links to yolo_msgs.egg-info/dependency_links.txt
+[3.516s] writing top-level names to yolo_msgs.egg-info/top_level.txt
+[3.516s] writing manifest file 'yolo_msgs.egg-info/SOURCES.txt'
+[3.583s] reading manifest file 'yolo_msgs.egg-info/SOURCES.txt'
+[3.584s] writing manifest file 'yolo_msgs.egg-info/SOURCES.txt'
+[3.612s] [  2%] Built target ament_cmake_python_build_yolo_msgs_egg
+[3.694s] [  2%] Built target yolo_msgs__rosidl_generator_type_description
+[3.704s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.715s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.743s] [  2%] Built target yolo_msgs__rs
+[4.457s] [  2%] Built target yolo_msgs__cpp
+[4.677s] [  8%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/vector2__description.c.o[0m
+[4.677s] [  8%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/pose2_d__description.c.o[0m
+[4.677s] [  8%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/point2_d__functions.c.o[0m
+[4.677s] [  8%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/point2_d__type_support.c.o[0m
+[4.677s] [  8%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/vector2__type_support.c.o[0m
+[4.678s] [  8%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/vector2__functions.c.o[0m
+[4.678s] [  8%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/point2_d__description.c.o[0m
+[4.678s] [  8%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/pose2_d__functions.c.o[0m
+[4.678s] [  8%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/pose2_d__type_support.c.o[0m
+[4.678s] [  9%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/bounding_box2_d__description.c.o[0m
+[4.678s] [ 10%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/bounding_box2_d__functions.c.o[0m
+[4.678s] [ 10%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/bounding_box2_d__type_support.c.o[0m
+[4.678s] [ 10%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/bounding_box3_d__functions.c.o[0m
+[4.678s] [ 11%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/bounding_box3_d__description.c.o[0m
+[4.678s] [ 12%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/bounding_box3_d__type_support.c.o[0m
+[4.679s] [ 13%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/mask__description.c.o[0m
+[4.738s] [ 15%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point2_d__description.c.o[0m
+[4.739s] [ 15%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/mask__functions.c.o[0m
+[4.739s] [ 15%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point2_d__functions.c.o[0m
+[4.739s] [ 15%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point2_d__type_support.c.o[0m
+[4.739s] [ 16%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/mask__type_support.c.o[0m
+[4.752s] [ 17%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point2_d_array__description.c.o[0m
+[4.752s] [ 18%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point2_d_array__functions.c.o[0m
+[4.752s] [ 18%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point2_d_array__type_support.c.o[0m
+[4.752s] [ 19%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point3_d__description.c.o[0m
+[4.755s] [ 19%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point3_d__functions.c.o[0m
+[4.760s] [ 21%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point3_d__type_support.c.o[0m
+[4.760s] [ 21%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point3_d_array__description.c.o[0m
+[4.760s] [ 21%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point3_d_array__functions.c.o[0m
+[4.767s] [ 22%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/key_point3_d_array__type_support.c.o[0m
+[4.768s] [ 22%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/detection__description.c.o[0m
+[4.782s] [ 23%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/detection__functions.c.o[0m
+[4.795s] [ 24%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/detection__type_support.c.o[0m
+[4.798s] [ 24%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/detection_array__description.c.o[0m
+[4.808s] [ 26%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/detection_array__type_support.c.o[0m
+[4.808s] [ 26%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/msg/detail/detection_array__functions.c.o[0m
+[4.818s] [ 28%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/srv/detail/set_classes__functions.c.o[0m
+[4.818s] [ 28%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/srv/detail/set_classes__description.c.o[0m
+[4.818s] [ 28%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_c.dir/rosidl_generator_c/yolo_msgs/srv/detail/set_classes__type_support.c.o[0m
+[4.885s] [ 28%] [32m[1mLinking C shared library libyolo_msgs__rosidl_generator_c.so[0m
+[4.928s] [ 28%] Built target yolo_msgs__rosidl_generator_c
+[4.939s] [ 32%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[4.939s] [ 32%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[4.939s] [ 32%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[4.939s] [ 32%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[4.939s] [ 32%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.939s] [ 32%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[5.592s] [ 34%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/bounding_box3_d__type_support.cpp.o[0m
+[5.592s] [ 34%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/vector2__type_support.cpp.o[0m
+[5.592s] [ 34%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/mask__type_support.cpp.o[0m
+[5.592s] [ 34%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/bounding_box2_d__type_support.cpp.o[0m
+[5.592s] [ 35%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/pose2_d__type_support.cpp.o[0m
+[5.592s] [ 34%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/point2_d__type_support.cpp.o[0m
+[5.592s] [ 36%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/key_point2_d__type_support.cpp.o[0m
+[5.593s] [ 36%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/key_point3_d__type_support.cpp.o[0m
+[5.593s] [ 37%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/detection__type_support.cpp.o[0m
+[5.593s] [ 38%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/key_point2_d_array__type_support.cpp.o[0m
+[5.593s] [ 39%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/key_point3_d_array__type_support.cpp.o[0m
+[5.623s] [ 40%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/point2_d__type_support.cpp.o[0m
+[5.673s] [ 44%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/bounding_box3_d__type_support.cpp.o[0m
+[5.674s] [ 44%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/vector2__type_support.cpp.o[0m
+[5.674s] [ 44%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/srv/set_classes__type_support.cpp.o[0m
+[5.675s] [ 44%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/bounding_box2_d__type_support.cpp.o[0m
+[5.675s] [ 44%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/yolo_msgs/msg/detection_array__type_support.cpp.o[0m
+[5.675s] [ 44%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/pose2_d__type_support.cpp.o[0m
+[5.675s] [ 44%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/mask__type_support.cpp.o[0m
+[5.675s] [ 45%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/key_point3_d__type_support.cpp.o[0m
+[5.675s] [ 46%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/key_point2_d__type_support.cpp.o[0m
+[5.676s] [ 47%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/key_point2_d_array__type_support.cpp.o[0m
+[5.676s] [ 47%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/key_point3_d_array__type_support.cpp.o[0m
+[5.760s] [ 47%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/detection__type_support.cpp.o[0m
+[5.762s] [ 48%] [32m[1mLinking CXX shared library libyolo_msgs__rosidl_typesupport_c.so[0m
+[5.852s] [ 48%] Built target yolo_msgs__rosidl_typesupport_c
+[5.872s] [ 49%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/msg/detection_array__type_support.cpp.o[0m
+[6.135s] [ 50%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/point2_d__type_support.cpp.o[0m
+[6.237s] [ 53%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/vector2__type_support.cpp.o[0m
+[6.238s] [ 53%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/yolo_msgs/srv/set_classes__type_support.cpp.o[0m
+[6.238s] [ 53%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/bounding_box2_d__type_support.cpp.o[0m
+[6.238s] [ 53%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/pose2_d__type_support.cpp.o[0m
+[6.239s] [ 53%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/bounding_box3_d__type_support.cpp.o[0m
+[6.248s] [ 54%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/mask__type_support.cpp.o[0m
+[6.250s] [ 55%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/vector2__type_support.c.o[0m
+[6.251s] [ 56%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/point2_d__type_support.c.o[0m
+[6.255s] [ 56%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/pose2_d__type_support.c.o[0m
+[6.266s] [ 57%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/key_point2_d__type_support.cpp.o[0m
+[6.266s] [ 57%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/key_point2_d_array__type_support.cpp.o[0m
+[6.322s] [ 58%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/bounding_box2_d__type_support.c.o[0m
+[6.325s] [ 59%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/key_point3_d__type_support.cpp.o[0m
+[6.363s] [ 60%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/bounding_box3_d__type_support.c.o[0m
+[6.393s] [ 60%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/key_point3_d_array__type_support.cpp.o[0m
+[6.395s] [ 61%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/detection__type_support.cpp.o[0m
+[6.449s] [ 61%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/mask__type_support.c.o[0m
+[6.461s] [ 62%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/key_point2_d__type_support.c.o[0m
+[6.495s] [ 62%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/point2_d__type_support.cpp.o[0m
+[6.522s] [ 63%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/msg/detail/detection_array__type_support.cpp.o[0m
+[6.532s] [ 63%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/key_point2_d_array__type_support.c.o[0m
+[6.612s] [ 64%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/key_point3_d__type_support.c.o[0m
+[6.683s] [ 65%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/point2_d__type_support_c.cpp.o[0m
+[6.693s] [ 66%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/key_point3_d_array__type_support.c.o[0m
+[6.713s] [ 66%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/vector2__type_support_c.cpp.o[0m
+[6.780s] [ 66%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/detection__type_support.c.o[0m
+[6.807s] [ 67%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/pose2_d__type_support_c.cpp.o[0m
+[6.826s] [ 69%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/msg/detail/detection_array__type_support.c.o[0m
+[6.826s] [ 70%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/yolo_msgs/srv/detail/set_classes__type_support.c.o[0m
+[6.828s] [ 69%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/vector2__type_support.cpp.o[0m
+[6.858s] [ 71%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/pose2_d__type_support.cpp.o[0m
+[6.862s] [ 71%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/yolo_msgs/srv/detail/set_classes__type_support.cpp.o[0m
+[6.881s] [ 72%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/bounding_box2_d__type_support_c.cpp.o[0m
+[6.896s] [ 72%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/bounding_box2_d__type_support.cpp.o[0m
+[6.900s] [ 72%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/bounding_box3_d__type_support_c.cpp.o[0m
+[6.909s] [ 73%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/bounding_box3_d__type_support.cpp.o[0m
+[6.927s] [ 73%] [32m[1mLinking C shared library libyolo_msgs__rosidl_typesupport_introspection_c.so[0m
+[7.002s] [ 73%] Built target yolo_msgs__rosidl_typesupport_introspection_c
+[7.006s] [ 73%] [32m[1mLinking CXX shared library libyolo_msgs__rosidl_typesupport_cpp.so[0m
+[7.020s] [ 74%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/mask__type_support_c.cpp.o[0m
+[7.025s] [ 74%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/mask__type_support.cpp.o[0m
+[7.077s] [ 74%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/key_point2_d__type_support_c.cpp.o[0m
+[7.218s] [ 74%] Built target yolo_msgs__rosidl_typesupport_cpp
+[7.238s] [ 75%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/key_point2_d_array__type_support_c.cpp.o[0m
+[7.424s] [ 76%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/key_point3_d__type_support_c.cpp.o[0m
+[7.467s] [ 77%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/key_point2_d__type_support.cpp.o[0m
+[7.526s] [ 78%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/key_point2_d_array__type_support.cpp.o[0m
+[7.562s] [ 78%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/key_point3_d__type_support.cpp.o[0m
+[7.668s] [ 78%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/key_point3_d_array__type_support_c.cpp.o[0m
+[7.696s] [ 79%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/detection__type_support_c.cpp.o[0m
+[7.732s] [ 80%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/key_point3_d_array__type_support.cpp.o[0m
+[7.748s] [ 81%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/msg/detail/detection_array__type_support_c.cpp.o[0m
+[7.758s] [ 81%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/yolo_msgs/srv/detail/set_classes__type_support_c.cpp.o[0m
+[7.765s] [ 82%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/detection__type_support.cpp.o[0m
+[7.775s] [ 83%] [32m[1mLinking CXX shared library libyolo_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[7.788s] [ 83%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/msg/detail/dds_fastrtps/detection_array__type_support.cpp.o[0m
+[7.882s] [ 84%] [32mBuilding CXX object CMakeFiles/yolo_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/yolo_msgs/srv/detail/dds_fastrtps/set_classes__type_support.cpp.o[0m
+[7.977s] [ 84%] Built target yolo_msgs__rosidl_typesupport_introspection_cpp
+[8.505s] [ 85%] [32m[1mLinking CXX shared library libyolo_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[8.579s] [ 85%] Built target yolo_msgs__rosidl_typesupport_fastrtps_c
+[8.674s] [ 86%] [32m[1mLinking CXX shared library libyolo_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[8.746s] [ 86%] Built target yolo_msgs__rosidl_typesupport_fastrtps_cpp
+[8.764s] [ 86%] Built target yolo_msgs
+[8.782s] [ 87%] [34m[1mGenerating Python code for ROS interfaces[0m
+[9.918s] [ 87%] Built target yolo_msgs__py
+[9.939s] [ 90%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_vector2_s.c.o[0m
+[9.939s] [ 90%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_point2_d_s.c.o[0m
+[9.939s] [ 90%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_bounding_box2_d_s.c.o[0m
+[9.939s] [ 90%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_pose2_d_s.c.o[0m
+[9.940s] [ 90%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_bounding_box3_d_s.c.o[0m
+[9.940s] [ 91%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_mask_s.c.o[0m
+[9.940s] [ 92%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_key_point2_d_s.c.o[0m
+[9.940s] [ 92%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_key_point2_d_array_s.c.o[0m
+[9.941s] [ 93%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_key_point3_d_s.c.o[0m
+[9.941s] [ 94%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_key_point3_d_array_s.c.o[0m
+[9.942s] [ 96%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/srv/_set_classes_s.c.o[0m
+[9.942s] [ 96%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_detection_array_s.c.o[0m
+[9.943s] [ 96%] [32mBuilding C object CMakeFiles/yolo_msgs__rosidl_generator_py.dir/rosidl_generator_py/yolo_msgs/msg/_detection_s.c.o[0m
+[10.164s] [ 96%] [32m[1mLinking C shared library libyolo_msgs__rosidl_generator_py.so[0m
+[10.208s] [ 96%] Built target yolo_msgs__rosidl_generator_py
+[10.226s] [ 98%] [32mBuilding C object CMakeFiles/yolo_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/yolo_msgs/_yolo_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[10.226s] [ 98%] [32mBuilding C object CMakeFiles/yolo_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/yolo_msgs/_yolo_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[10.226s] [ 98%] [32mBuilding C object CMakeFiles/yolo_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/yolo_msgs/_yolo_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[10.351s] [ 99%] [32m[1mLinking C shared module rosidl_generator_py/yolo_msgs/yolo_msgs_s__rosidl_typesupport_c.so[0m
+[10.353s] [100%] [32m[1mLinking C shared module rosidl_generator_py/yolo_msgs/yolo_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[10.355s] [100%] [32m[1mLinking C shared module rosidl_generator_py/yolo_msgs/yolo_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[10.382s] [100%] Built target yolo_msgs_s__rosidl_typesupport_c
+[10.384s] [100%] Built target yolo_msgs_s__rosidl_typesupport_introspection_c
+[10.385s] [100%] Built target yolo_msgs_s__rosidl_typesupport_fastrtps_c
+[10.397s] Invoked command in '/home/karlo-jularic/ros2_ws/src/build/yolo_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/karlo-jularic/ros2_ws/src/build/yolo_msgs -- -j16 -l16
+[10.406s] Invoking command in '/home/karlo-jularic/ros2_ws/src/build/yolo_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/src/build/yolo_msgs
+[10.413s] -- Install configuration: ""
+[10.413s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/ament_index/resource_index/rosidl_interfaces/yolo_msgs
+[10.413s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Point2D.json
+[10.413s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Vector2.json
+[10.414s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Pose2D.json
+[10.414s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/BoundingBox2D.json
+[10.414s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/BoundingBox3D.json
+[10.414s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Mask.json
+[10.414s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint2D.json
+[10.415s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint2DArray.json
+[10.415s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint3D.json
+[10.415s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint3DArray.json
+[10.415s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Detection.json
+[10.415s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/DetectionArray.json
+[10.416s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/srv/SetClasses.json
+[10.416s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs
+[10.416s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg
+[10.416s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detection.h
+[10.416s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/point2_d.h
+[10.417s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/key_point3_d_array.h
+[10.417s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail
+[10.417s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__description.c
+[10.417s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__type_support.h
+[10.417s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__functions.h
+[10.417s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__functions.h
+[10.418s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__functions.h
+[10.418s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__struct.h
+[10.418s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__functions.h
+[10.418s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__functions.h
+[10.418s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__description.c
+[10.418s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__functions.c
+[10.418s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__functions.c
+[10.418s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__functions.c
+[10.418s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__type_support.c
+[10.419s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__struct.h
+[10.419s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__functions.h
+[10.419s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__functions.c
+[10.419s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__functions.h
+[10.419s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__struct.h
+[10.419s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__type_support.h
+[10.419s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__struct.h
+[10.419s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__description.c
+[10.420s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__type_support.h
+[10.420s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__description.c
+[10.420s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__struct.h
+[10.420s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__type_support.c
+[10.420s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__type_support.c
+[10.420s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__description.c
+[10.420s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__struct.h
+[10.420s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__functions.c
+[10.420s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__type_support.c
+[10.421s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__functions.c
+[10.421s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__functions.c
+[10.421s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__type_support.h
+[10.421s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__functions.c
+[10.421s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__type_support.c
+[10.421s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__functions.h
+[10.421s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__type_support.c
+[10.421s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__functions.c
+[10.421s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__functions.h
+[10.422s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__type_support.h
+[10.422s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__type_support.h
+[10.422s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__struct.h
+[10.422s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__struct.h
+[10.422s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__functions.c
+[10.422s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__type_support.c
+[10.422s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__type_support.h
+[10.422s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__type_support.c
+[10.422s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__functions.c
+[10.423s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__description.c
+[10.423s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__description.c
+[10.423s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__functions.h
+[10.423s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__description.c
+[10.423s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__functions.h
+[10.423s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__type_support.h
+[10.423s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__description.c
+[10.424s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__type_support.c
+[10.424s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__description.c
+[10.424s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__type_support.c
+[10.424s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__struct.h
+[10.424s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__description.c
+[10.424s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__functions.c
+[10.424s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__type_support.c
+[10.425s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__type_support.h
+[10.425s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__functions.h
+[10.425s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__type_support.h
+[10.425s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__struct.h
+[10.425s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__struct.h
+[10.425s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__type_support.h
+[10.425s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__description.c
+[10.425s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__type_support.c
+[10.425s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__type_support.h
+[10.425s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__struct.h
+[10.426s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/key_point2_d_array.h
+[10.426s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/pose2_d.h
+[10.426s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/bounding_box2_d.h
+[10.426s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/mask.h
+[10.426s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/key_point2_d.h
+[10.426s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/key_point3_d.h
+[10.426s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/bounding_box3_d.h
+[10.426s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/rosidl_generator_c__visibility_control.h
+[10.426s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detection_array.h
+[10.427s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/vector2.h
+[10.427s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv
+[10.427s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail
+[10.427s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__functions.h
+[10.427s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__type_support.h
+[10.427s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__type_support.c
+[10.427s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__functions.c
+[10.427s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__struct.h
+[10.428s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__description.c
+[10.428s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/set_classes.h
+[10.428s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/environment/library_path.sh
+[10.428s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/environment/library_path.dsv
+[10.428s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_generator_c.so
+[10.429s] -- Set non-toolchain portion of runtime path of "/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_generator_c.so" to ""
+[10.429s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs
+[10.429s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg
+[10.429s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail
+[10.429s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__rosidl_typesupport_fastrtps_c.h
+[10.429s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__rosidl_typesupport_fastrtps_c.h
+[10.429s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__rosidl_typesupport_fastrtps_c.h
+[10.430s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__rosidl_typesupport_fastrtps_c.h
+[10.430s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__rosidl_typesupport_fastrtps_c.h
+[10.430s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__rosidl_typesupport_fastrtps_c.h
+[10.430s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__rosidl_typesupport_fastrtps_c.h
+[10.430s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__rosidl_typesupport_fastrtps_c.h
+[10.430s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__rosidl_typesupport_fastrtps_c.h
+[10.430s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__rosidl_typesupport_fastrtps_c.h
+[10.430s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__rosidl_typesupport_fastrtps_c.h
+[10.430s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__rosidl_typesupport_fastrtps_c.h
+[10.430s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[10.431s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv
+[10.431s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail
+[10.431s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__rosidl_typesupport_fastrtps_c.h
+[10.431s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_fastrtps_c.so
+[10.431s] -- Set non-toolchain portion of runtime path of "/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[10.432s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs
+[10.432s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg
+[10.432s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail
+[10.432s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__rosidl_typesupport_introspection_c.h
+[10.432s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__rosidl_typesupport_introspection_c.h
+[10.432s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__rosidl_typesupport_introspection_c.h
+[10.432s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__rosidl_typesupport_introspection_c.h
+[10.432s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__rosidl_typesupport_introspection_c.h
+[10.432s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__type_support.c
+[10.432s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__rosidl_typesupport_introspection_c.h
+[10.433s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__type_support.c
+[10.433s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__type_support.c
+[10.433s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__rosidl_typesupport_introspection_c.h
+[10.433s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__type_support.c
+[10.433s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__type_support.c
+[10.433s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__type_support.c
+[10.433s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__rosidl_typesupport_introspection_c.h
+[10.433s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__rosidl_typesupport_introspection_c.h
+[10.433s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__type_support.c
+[10.434s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__type_support.c
+[10.434s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__rosidl_typesupport_introspection_c.h
+[10.434s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__type_support.c
+[10.434s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__rosidl_typesupport_introspection_c.h
+[10.434s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__type_support.c
+[10.434s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__type_support.c
+[10.434s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__rosidl_typesupport_introspection_c.h
+[10.435s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__type_support.c
+[10.435s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[10.435s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv
+[10.435s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail
+[10.435s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__rosidl_typesupport_introspection_c.h
+[10.435s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__type_support.c
+[10.435s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_introspection_c.so
+[10.436s] -- Set non-toolchain portion of runtime path of "/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_introspection_c.so" to ""
+[10.436s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_c.so
+[10.436s] -- Set non-toolchain portion of runtime path of "/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_c.so" to ""
+[10.436s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs
+[10.437s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg
+[10.437s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/key_point2_d_array.hpp
+[10.437s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/pose2_d.hpp
+[10.437s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail
+[10.437s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__traits.hpp
+[10.437s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__builder.hpp
+[10.437s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__traits.hpp
+[10.437s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__type_support.hpp
+[10.437s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__struct.hpp
+[10.437s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__traits.hpp
+[10.438s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__builder.hpp
+[10.438s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__traits.hpp
+[10.438s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__struct.hpp
+[10.438s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__struct.hpp
+[10.438s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__builder.hpp
+[10.438s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__struct.hpp
+[10.438s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__struct.hpp
+[10.438s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__builder.hpp
+[10.439s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__type_support.hpp
+[10.439s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__type_support.hpp
+[10.439s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__type_support.hpp
+[10.439s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__struct.hpp
+[10.439s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__builder.hpp
+[10.439s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__builder.hpp
+[10.439s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__traits.hpp
+[10.439s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__type_support.hpp
+[10.440s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__traits.hpp
+[10.440s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__builder.hpp
+[10.440s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__builder.hpp
+[10.440s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__struct.hpp
+[10.440s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__builder.hpp
+[10.440s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__builder.hpp
+[10.440s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__type_support.hpp
+[10.440s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__traits.hpp
+[10.441s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__struct.hpp
+[10.441s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__type_support.hpp
+[10.441s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__type_support.hpp
+[10.441s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__type_support.hpp
+[10.441s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__type_support.hpp
+[10.441s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__builder.hpp
+[10.441s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__traits.hpp
+[10.441s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__type_support.hpp
+[10.441s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__type_support.hpp
+[10.442s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__struct.hpp
+[10.442s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__struct.hpp
+[10.442s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__traits.hpp
+[10.442s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__traits.hpp
+[10.442s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__struct.hpp
+[10.442s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__builder.hpp
+[10.442s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__struct.hpp
+[10.443s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__traits.hpp
+[10.443s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__traits.hpp
+[10.443s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/bounding_box3_d.hpp
+[10.443s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/key_point3_d_array.hpp
+[10.443s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/key_point3_d.hpp
+[10.443s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detection.hpp
+[10.443s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/mask.hpp
+[10.443s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/key_point2_d.hpp
+[10.443s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/bounding_box2_d.hpp
+[10.444s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[10.444s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/vector2.hpp
+[10.444s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detection_array.hpp
+[10.444s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/point2_d.hpp
+[10.444s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv
+[10.444s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail
+[10.444s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__builder.hpp
+[10.444s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__type_support.hpp
+[10.444s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__traits.hpp
+[10.445s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__struct.hpp
+[10.445s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/set_classes.hpp
+[10.445s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs
+[10.445s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg
+[10.445s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail
+[10.445s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[10.445s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__rosidl_typesupport_fastrtps_cpp.hpp
+[10.445s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[10.445s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/dds_fastrtps
+[10.446s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__rosidl_typesupport_fastrtps_cpp.hpp
+[10.446s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__rosidl_typesupport_fastrtps_cpp.hpp
+[10.446s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[10.446s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[10.446s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__rosidl_typesupport_fastrtps_cpp.hpp
+[10.446s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__rosidl_typesupport_fastrtps_cpp.hpp
+[10.446s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__rosidl_typesupport_fastrtps_cpp.hpp
+[10.446s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__rosidl_typesupport_fastrtps_cpp.hpp
+[10.446s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__rosidl_typesupport_fastrtps_cpp.hpp
+[10.447s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[10.447s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv
+[10.447s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail
+[10.447s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/dds_fastrtps
+[10.447s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__rosidl_typesupport_fastrtps_cpp.hpp
+[10.447s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_fastrtps_cpp.so
+[10.448s] -- Set non-toolchain portion of runtime path of "/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[10.448s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs
+[10.448s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg
+[10.448s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail
+[10.448s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__rosidl_typesupport_introspection_cpp.hpp
+[10.448s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__rosidl_typesupport_introspection_cpp.hpp
+[10.448s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__rosidl_typesupport_introspection_cpp.hpp
+[10.448s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__rosidl_typesupport_introspection_cpp.hpp
+[10.449s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__type_support.cpp
+[10.449s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__rosidl_typesupport_introspection_cpp.hpp
+[10.449s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__type_support.cpp
+[10.449s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__rosidl_typesupport_introspection_cpp.hpp
+[10.449s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__type_support.cpp
+[10.449s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/mask__rosidl_typesupport_introspection_cpp.hpp
+[10.449s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection__type_support.cpp
+[10.449s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__rosidl_typesupport_introspection_cpp.hpp
+[10.449s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/detection_array__type_support.cpp
+[10.450s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d__type_support.cpp
+[10.450s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__rosidl_typesupport_introspection_cpp.hpp
+[10.450s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/vector2__rosidl_typesupport_introspection_cpp.hpp
+[10.450s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box2_d__type_support.cpp
+[10.450s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d_array__type_support.cpp
+[10.450s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__type_support.cpp
+[10.450s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point2_d_array__rosidl_typesupport_introspection_cpp.hpp
+[10.450s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/point2_d__rosidl_typesupport_introspection_cpp.hpp
+[10.451s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/pose2_d__type_support.cpp
+[10.451s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/bounding_box3_d__type_support.cpp
+[10.451s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/msg/detail/key_point3_d__type_support.cpp
+[10.451s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv
+[10.451s] -- Up-to-date: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail
+[10.451s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__rosidl_typesupport_introspection_cpp.hpp
+[10.451s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/include/yolo_msgs/yolo_msgs/srv/detail/set_classes__type_support.cpp
+[10.451s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_introspection_cpp.so
+[10.452s] -- Set non-toolchain portion of runtime path of "/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[10.452s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_cpp.so
+[10.453s] -- Set non-toolchain portion of runtime path of "/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_typesupport_cpp.so" to ""
+[10.453s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/environment/pythonpath.sh
+[10.453s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/environment/pythonpath.dsv
+[10.453s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs-4.6.0-py3.12.egg-info
+[10.453s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs-4.6.0-py3.12.egg-info/dependency_links.txt
+[10.453s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs-4.6.0-py3.12.egg-info/top_level.txt
+[10.454s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs-4.6.0-py3.12.egg-info/SOURCES.txt
+[10.454s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs-4.6.0-py3.12.egg-info/PKG-INFO
+[10.454s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs
+[10.454s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/yolo_msgs_s__rosidl_typesupport_introspection_c.so
+[10.454s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/yolo_msgs_s__rosidl_typesupport_fastrtps_c.so
+[10.454s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg
+[10.454s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_mask.py
+[10.454s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_point2_d_s.c
+[10.455s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_bounding_box3_d.py
+[10.455s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/__init__.py
+[10.455s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_detection_array.py
+[10.455s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_pose2_d_s.c
+[10.455s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point2_d.py
+[10.455s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_pose2_d.py
+[10.455s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_detection_array_s.c
+[10.455s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point2_d_s.c
+[10.455s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_bounding_box2_d.py
+[10.456s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point3_d_s.c
+[10.456s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_bounding_box3_d_s.c
+[10.456s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_vector2_s.c
+[10.456s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point2_d_array_s.c
+[10.456s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point3_d_array_s.c
+[10.456s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_detection.py
+[10.456s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_vector2.py
+[10.456s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point2_d_array.py
+[10.457s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_bounding_box2_d_s.c
+[10.457s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_point2_d.py
+[10.457s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point3_d.py
+[10.457s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point3_d_array.py
+[10.457s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_mask_s.c
+[10.457s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_detection_s.c
+[10.457s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/__init__.py
+[10.457s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/yolo_msgs_s__rosidl_typesupport_c.so
+[10.458s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/_yolo_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[10.458s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/srv
+[10.458s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/srv/__init__.py
+[10.458s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/srv/_set_classes_s.c
+[10.458s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/srv/_set_classes.py
+[10.458s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/_yolo_msgs_s.ep.rosidl_typesupport_c.c
+[10.458s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/_yolo_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[10.502s] Listing '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs'...
+[10.503s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/__init__.py'...
+[10.503s] Listing '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg'...
+[10.503s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/__init__.py'...
+[10.503s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_bounding_box2_d.py'...
+[10.503s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_bounding_box3_d.py'...
+[10.503s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_detection.py'...
+[10.503s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_detection_array.py'...
+[10.503s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point2_d.py'...
+[10.504s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point2_d_array.py'...
+[10.504s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point3_d.py'...
+[10.504s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_key_point3_d_array.py'...
+[10.504s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_mask.py'...
+[10.504s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_point2_d.py'...
+[10.504s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_pose2_d.py'...
+[10.504s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/msg/_vector2.py'...
+[10.504s] Listing '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/srv'...
+[10.505s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/srv/__init__.py'...
+[10.505s] Compiling '/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/srv/_set_classes.py'...
+[10.508s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/yolo_msgs_s__rosidl_typesupport_fastrtps_c.so
+[10.508s] -- Set non-toolchain portion of runtime path of "/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/yolo_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[10.508s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/yolo_msgs_s__rosidl_typesupport_introspection_c.so
+[10.509s] -- Set non-toolchain portion of runtime path of "/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/yolo_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[10.509s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/yolo_msgs_s__rosidl_typesupport_c.so
+[10.510s] -- Set non-toolchain portion of runtime path of "/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/python3.12/site-packages/yolo_msgs/yolo_msgs_s__rosidl_typesupport_c.so" to ""
+[10.510s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_generator_py.so
+[10.510s] -- Set non-toolchain portion of runtime path of "/home/karlo-jularic/ros2_ws/src/install/yolo_msgs/lib/libyolo_msgs__rosidl_generator_py.so" to ""
+[10.511s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/ament_index/resource_index/rust_packages/yolo_msgs
+[10.511s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/rust
+[10.511s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/rust/build.rs
+[10.511s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/rust/src
+[10.511s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/rust/src/srv.rs
+[10.511s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/rust/src/lib.rs
+[10.511s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/rust/src/msg
+[10.511s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/rust/src/msg/rmw.rs
+[10.511s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/rust/src/msg.rs
+[10.512s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/rust/src/srv
+[10.512s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/rust/src/srv/rmw.rs
+[10.512s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/rust/Cargo.toml
+[10.512s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Point2D.idl
+[10.512s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Vector2.idl
+[10.512s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Pose2D.idl
+[10.512s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/BoundingBox2D.idl
+[10.512s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/BoundingBox3D.idl
+[10.513s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Mask.idl
+[10.513s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint2D.idl
+[10.513s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint2DArray.idl
+[10.513s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint3D.idl
+[10.513s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint3DArray.idl
+[10.513s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Detection.idl
+[10.514s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/DetectionArray.idl
+[10.514s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/srv/SetClasses.idl
+[10.514s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Point2D.msg
+[10.514s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Vector2.msg
+[10.514s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Pose2D.msg
+[10.514s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/BoundingBox2D.msg
+[10.514s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/BoundingBox3D.msg
+[10.515s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Mask.msg
+[10.515s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint2D.msg
+[10.515s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint2DArray.msg
+[10.515s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint3D.msg
+[10.515s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/KeyPoint3DArray.msg
+[10.515s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/Detection.msg
+[10.516s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/msg/DetectionArray.msg
+[10.516s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/srv/SetClasses.srv
+[10.516s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/ament_index/resource_index/package_run_dependencies/yolo_msgs
+[10.516s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/ament_index/resource_index/parent_prefix_path/yolo_msgs
+[10.516s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/environment/ament_prefix_path.sh
+[10.516s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/environment/ament_prefix_path.dsv
+[10.517s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/environment/path.sh
+[10.517s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/environment/path.dsv
+[10.517s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/local_setup.bash
+[10.517s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/local_setup.sh
+[10.517s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/local_setup.zsh
+[10.517s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/local_setup.dsv
+[10.518s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/package.dsv
+[10.518s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/ament_index/resource_index/packages/yolo_msgs
+[10.518s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/export_yolo_msgs__rosidl_generator_cExport.cmake
+[10.518s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/export_yolo_msgs__rosidl_generator_cExport-noconfig.cmake
+[10.518s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/export_yolo_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[10.518s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/export_yolo_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[10.519s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/yolo_msgs__rosidl_typesupport_introspection_cExport.cmake
+[10.519s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/yolo_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[10.519s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/yolo_msgs__rosidl_typesupport_cExport.cmake
+[10.519s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/yolo_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[10.519s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/export_yolo_msgs__rosidl_generator_cppExport.cmake
+[10.520s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/export_yolo_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[10.520s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/export_yolo_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[10.520s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/yolo_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[10.520s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/yolo_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[10.520s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/yolo_msgs__rosidl_typesupport_cppExport.cmake
+[10.520s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/yolo_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[10.521s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/export_yolo_msgs__rosidl_generator_pyExport.cmake
+[10.521s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/export_yolo_msgs__rosidl_generator_pyExport-noconfig.cmake
+[10.521s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/rosidl_cmake-extras.cmake
+[10.521s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[10.521s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[10.521s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[10.522s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[10.522s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[10.522s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[10.522s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/yolo_msgsConfig.cmake
+[10.522s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/cmake/yolo_msgsConfig-version.cmake
+[10.522s] -- Installing: /home/karlo-jularic/ros2_ws/src/install/yolo_msgs/share/yolo_msgs/package.xml
+[10.525s] Invoked command in '/home/karlo-jularic/ros2_ws/src/build/yolo_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/karlo-jularic/ros2_ws/src/build/yolo_msgs

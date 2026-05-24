@@ -1,0 +1,26 @@
+[0.683s] Invoking command in '/home/karlo-jularic/ros2_ws/src/prarob_calib': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/build/prarob_calib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/prarob_calib build --build-base /home/karlo-jularic/ros2_ws/build/prarob_calib/build install --record /home/karlo-jularic/ros2_ws/build/prarob_calib/install.log --single-version-externally-managed install_data
+[0.909s] running egg_info
+[0.925s] writing ../../build/prarob_calib/prarob_calib.egg-info/PKG-INFO
+[0.926s] writing dependency_links to ../../build/prarob_calib/prarob_calib.egg-info/dependency_links.txt
+[0.926s] writing entry points to ../../build/prarob_calib/prarob_calib.egg-info/entry_points.txt
+[0.926s] writing requirements to ../../build/prarob_calib/prarob_calib.egg-info/requires.txt
+[0.926s] writing top-level names to ../../build/prarob_calib/prarob_calib.egg-info/top_level.txt
+[0.960s] reading manifest file '../../build/prarob_calib/prarob_calib.egg-info/SOURCES.txt'
+[0.961s] adding license file 'LICENSE'
+[0.961s] writing manifest file '../../build/prarob_calib/prarob_calib.egg-info/SOURCES.txt'
+[0.961s] running build
+[0.961s] running build_py
+[0.961s] copying prarob_calib/camera_to_world.py -> /home/karlo-jularic/ros2_ws/build/prarob_calib/build/lib/prarob_calib
+[0.962s] running install
+[0.967s] running install_lib
+[0.984s] copying /home/karlo-jularic/ros2_ws/build/prarob_calib/build/lib/prarob_calib/camera_to_world.py -> /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages/prarob_calib
+[0.984s] byte-compiling /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages/prarob_calib/camera_to_world.py to camera_to_world.cpython-312.pyc
+[0.986s] running install_data
+[0.986s] copying config/camera_calibration_params.yaml -> /home/karlo-jularic/ros2_ws/install/prarob_calib/share/prarob_calib/config
+[0.986s] running install_egg_info
+[1.004s] removing '/home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages/prarob_calib-0.0.0-py3.12.egg-info' (and everything under it)
+[1.005s] Copying ../../build/prarob_calib/prarob_calib.egg-info to /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages/prarob_calib-0.0.0-py3.12.egg-info
+[1.006s] running install_scripts
+[1.124s] Installing cam_to_world script to /home/karlo-jularic/ros2_ws/install/prarob_calib/lib/prarob_calib
+[1.124s] writing list of installed files to '/home/karlo-jularic/ros2_ws/build/prarob_calib/install.log'
+[1.144s] Invoked command in '/home/karlo-jularic/ros2_ws/src/prarob_calib' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/build/prarob_calib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/install/prarob_calib/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/prarob_calib build --build-base /home/karlo-jularic/ros2_ws/build/prarob_calib/build install --record /home/karlo-jularic/ros2_ws/build/prarob_calib/install.log --single-version-externally-managed install_data

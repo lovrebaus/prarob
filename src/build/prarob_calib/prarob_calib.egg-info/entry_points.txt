@@ -1,0 +1,2 @@
+[console_scripts]
+cam_to_world = prarob_calib.camera_to_world:main

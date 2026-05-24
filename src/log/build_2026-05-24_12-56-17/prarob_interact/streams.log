@@ -1,0 +1,29 @@
+[1.036s] Invoking command in '/home/karlo-jularic/ros2_ws/src/prarob_interact': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/src/build/prarob_interact/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/prarob_interact build --build-base /home/karlo-jularic/ros2_ws/src/build/prarob_interact/build install --record /home/karlo-jularic/ros2_ws/src/build/prarob_interact/install.log --single-version-externally-managed install_data
+[1.316s] running egg_info
+[1.338s] writing ../build/prarob_interact/prarob_interact.egg-info/PKG-INFO
+[1.339s] writing dependency_links to ../build/prarob_interact/prarob_interact.egg-info/dependency_links.txt
+[1.339s] writing entry points to ../build/prarob_interact/prarob_interact.egg-info/entry_points.txt
+[1.339s] writing requirements to ../build/prarob_interact/prarob_interact.egg-info/requires.txt
+[1.340s] writing top-level names to ../build/prarob_interact/prarob_interact.egg-info/top_level.txt
+[1.385s] reading manifest file '../build/prarob_interact/prarob_interact.egg-info/SOURCES.txt'
+[1.386s] writing manifest file '../build/prarob_interact/prarob_interact.egg-info/SOURCES.txt'
+[1.386s] running build
+[1.386s] running build_py
+[1.386s] copying prarob_interact/tools.py -> /home/karlo-jularic/ros2_ws/src/build/prarob_interact/build/lib/prarob_interact
+[1.387s] copying prarob_interact/config.py -> /home/karlo-jularic/ros2_ws/src/build/prarob_interact/build/lib/prarob_interact
+[1.387s] copying prarob_interact/.env -> /home/karlo-jularic/ros2_ws/src/build/prarob_interact/build/lib/prarob_interact
+[1.387s] running install
+[1.393s] running install_lib
+[1.416s] copying /home/karlo-jularic/ros2_ws/src/build/prarob_interact/build/lib/prarob_interact/tools.py -> /home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/python3.12/site-packages/prarob_interact
+[1.416s] copying /home/karlo-jularic/ros2_ws/src/build/prarob_interact/build/lib/prarob_interact/.env -> /home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/python3.12/site-packages/prarob_interact
+[1.417s] copying /home/karlo-jularic/ros2_ws/src/build/prarob_interact/build/lib/prarob_interact/config.py -> /home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/python3.12/site-packages/prarob_interact
+[1.417s] byte-compiling /home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/tools.py to tools.cpython-312.pyc
+[1.419s] byte-compiling /home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/python3.12/site-packages/prarob_interact/config.py to config.cpython-312.pyc
+[1.419s] running install_data
+[1.420s] running install_egg_info
+[1.444s] removing '/home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/python3.12/site-packages/prarob_interact-0.0.0-py3.12.egg-info' (and everything under it)
+[1.444s] Copying ../build/prarob_interact/prarob_interact.egg-info to /home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/python3.12/site-packages/prarob_interact-0.0.0-py3.12.egg-info
+[1.445s] running install_scripts
+[1.593s] Installing text_interface script to /home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/prarob_interact
+[1.594s] writing list of installed files to '/home/karlo-jularic/ros2_ws/src/build/prarob_interact/install.log'
+[1.636s] Invoked command in '/home/karlo-jularic/ros2_ws/src/prarob_interact' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/karlo-jularic/ros2_ws/src/build/prarob_interact/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/karlo-jularic/ros2_ws/src/install/prarob_interact/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/prarob_interact build --build-base /home/karlo-jularic/ros2_ws/src/build/prarob_interact/build install --record /home/karlo-jularic/ros2_ws/src/build/prarob_interact/install.log --single-version-externally-managed install_data
